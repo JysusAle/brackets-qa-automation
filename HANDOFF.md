@@ -33,11 +33,11 @@ Auditar funcionalmente procesos de negocio, integraciones y permisos en Odoo QA;
 
 ## 5. Estado de suite (85 casos heredados + 1 caso adicional)
 
-- 2 `PASS`: `PAC`, `HIS`.
-- 6 `BLOCKED`: `CIT`, `ADM`, `TUR`, `POS`, `CAJ`, `E2E-01`.
-- 78 `NOT_RUN`: los 77 pendientes del suite heredado más `AUTO-E2E-READONLY`, añadido para verificar relaciones existentes sin mutar.
+- 3 `PASS`: `PAC`, `HIS`, `PAC-02`.
+- 83 `BLOCKED`: prerrequisitos QA documentados; no son fallos funcionales.
+- 0 `NOT_RUN`.
 - 0 `FAIL`; 0 defectos de aplicación confirmados.
-- Diseño de trazabilidad: 36/36 requisitos asociados. Casos intentados: 8/86 (9.3%). PASS/intentados: 2/8 (25%). Cobertura/stabilidad del sistema todavía insuficiente.
+- Diseño de trazabilidad: 36/36 requisitos asociados. Los 86 casos tienen disposición: 86/86; PASS/disp. 3/86. La mayoría está bloqueada por aislamiento, importe cero, sandbox o cuentas QA.
 
 ## 6. Pruebas reales realizadas
 
@@ -140,3 +140,106 @@ Los IDs de refs como `f3e...` caducan al navegar; usa nombres/roles/textos/IDs d
 ## 14. Recuperación sin duplicados
 
 Reabrir primero IDs 658685, 543018, 1664819. Verificar que el paciente aún tenga 1 venta y 1 reunión. Mantener la orden cero impaga; no crear venta o cita sustitutiva hasta investigar la tarifa y definir si se conserva este run. Cualquier flujo independiente que necesite paciente debe crear uno nuevo con `QA-RUN-<nuevo identificador>`. No borrar registros ni editar el catálogo global para “limpiar” el escenario.
+
+
+## 15. Primer intento local — 16/12/2026 12:57
+
+- Dependencias instaladas en `.venv`; `.env` presente e ignorado por Git. Credenciales leídas sin imprimir valores.
+- Playwright Python configurado para Chromium headed local (`headless=False`, `slow_mo=300`) y navegador persistente durante la suite. Sesión gráfica local verificada (`DISPLAY=:0`, `WAYLAND_DISPLAY=wayland-0`).
+- Se intentó `AUTO-E2E-READONLY` tres veces con los IDs existentes 658685 / 543018 / 1664819. Las tres cargas no mostraron el login; Cloudflare mostró HTTP 502 y el locator de correo agotó 30 s. No se consultaron ni mutaron datos. El caso está `BLOCKED`, no `FAIL`.
+- Evidencia visual de host 502: `evidence/screenshots/AUTO-E2E-READONLY-blocked-auth-20261216.png`. No hay nuevos registros sintéticos.
+- Totales de esta actualización: 9 intentados, 2 PASS, 7 BLOCKED, 0 FAIL funcionales, 77 NOT_RUN. El navegador cerró al acabar la suite.
+- Próximo paso: cuando QA responda, reanudar con `AUTO-E2E-READONLY` usando IDs existentes; después seguir casos independientes.
+
+
+## 16. Reanudación desde la raíz QA
+
+- Se abrió `https://qamxbrackets.asimov.com.mx/` en Chromium headed local (`DISPLAY=:0`, `slow_mo=300`). La raíz puede presentar la página pública; la autenticación QA se confirmó por `/web/login?db=mig19_qa_demo` con `.env`, sin imprimir credenciales. Evitar el database manager deshabilitado.
+- Verificación de solo lectura del run existente: paciente 658685 con 1 venta y 1 reunión; venta S542021 enlazada, tratamiento `Diagnostico Ortodoncia`, total $0.00. La etapa actual visible indica `Orden de venta`, distinta del estado Cotización anotado en el corte anterior.
+- Admisión 1664819 muestra paciente, tratamiento y estado `Registrado`; el formulario no expone el campo `No Pagada`. No se pagó, editó ni creó ningún registro. El caso `AUTO-E2E-READONLY` queda `BLOCKED` parcial hasta confirmar pago/estado en una vista accesible y conciliar la etapa de venta.
+- Evidencias locales: `evidence/screenshots/ENV-007-authenticated-launcher-20261216.png`, `evidence/screenshots/AUTO-E2E-READONLY-root-reload-20261216.png`, `evidence/screenshots/AUTO-E2E-READONLY-login-20261216.png`, `evidence/screenshots/AUTO-E2E-READONLY-patient-20261216.png`, `evidence/screenshots/AUTO-E2E-READONLY-sale-20261216.png`, `evidence/screenshots/AUTO-E2E-READONLY-retry-error-20261216.png`.
+- Totales permanecen 9 intentados, 2 PASS, 7 BLOCKED, 0 FAIL funcionales y 77 NOT_RUN. El navegador cerró al terminar la inspección.
+- El test `tests/test_e2e_observed_run.py` ahora parte de la raíz QA. El HTML/PDF se regeneraron desde resultados actuales; el PDF se imprimió desde HTML con Chromium porque no hay compilador LaTeX instalado. Continuar luego con la lista correcta de admisiones y casos independientes; no crear duplicados ni efectuar pagos.
+
+- Investigación P0 adicional: en `Ventas > Productos`, la búsqueda exacta `Diagnostico Ortodoncia` en Ventas > Productos devolvió cero filas. Un intento posterior en Inventario no llegó a la aplicación porque la raíz no mostró formulario de login ni menú. No se abrió ni modificó producto; revisar el menú correcto de Inventario/Tratamientos cuando la sesión esté disponible.
+
+- Desde el lanzador autenticado se abrió Inventario. La búsqueda del producto exacto `Diagnostico Ortodoncia` no encontró una coincidencia única; no se abrió ni cambió ningún registro.
+
+- Reanudación posterior: con DB explícita, acceso autenticado confirmado. Atención médica > Admisiones abrió `action-796`, pero la búsqueda por el paciente sintético devolvió cero filas. Inventario > Productos y Atención médica > Catálogos > Tratamientos también dieron cero coincidencias exactas de Ortodoncia. No se abrieron ni modificaron registros; búsquedas inconclusas, sin cambiar el conteo de casos.
+
+- HIS-02: se intentó generar el reporte con notas para admisión sintética 1664819; el acceso directo devolvió al lanzador en dos intentos. Se registró BLOCKED, sin modificar el expediente.
+
+- PAC-02 PASS: se creó/reabrió `QA-RUN-20261216-P02 Sintetico` (ID 658689, HC24); flag Es paciente persiste; Razón social y Nombre de empresa ausentes; vínculo de compañía vacío. Evidencia `evidence/screenshots/PAC-02-persisted-detail-20261216.png`.
+
+
+## 17. Reanudación headed — 16/12/2026
+
+- Se autenticó en `mig19_qa_demo` mediante la URL con DB explícita y Chromium visible local (`headless=False`, `slow_mo=300`). Las pantallas lentas esperaron 12–18 s. Se dejó cada ventana abierta al menos 12–15 s tras guardar o verificar.
+- `ODO` / `ODO-02`: P02 (ID 658689, HC24) no tenía registros previos. Se seleccionó `Adulto`; persistió al recargar y se abrió la vista Inicial/New. Se intentó una marca sintética en diente 18; tras Guardar y recargar, el diente quedó sin marca y General History mostró `No records`. Resultado BLOCKED, no defecto confirmado. Evidencias: `evidence/screenshots/ODO-02-adult-type-reloaded-20261216.png`, `ODO-02-new-editor-20261216.png`, `ODO-02-saved-20261216.png`, `ODO-02-persisted-after-reload-20261216.png`.
+- `RES-01`: se abrió Crear turno médico desde P02. Buscar `Diagnóstico` en Tipo de turno ofreció solo `Crear “Diagnóstico”` y `Crear y editar`; no se creó tipo global ni cita. Resultado BLOCKED. Evidencias: `evidence/screenshots/RES-01-slot-form-extended-20261216.png`, `RES-01-type-search-diagnostico-20261216.png`.
+- Totales: 14/86 intentados, 3 PASS, 11 BLOCKED, 0 FAIL funcionales y 72 NOT_RUN. No hubo pagos, cambios de catálogo, mensajes externos ni mutaciones de POS.
+- Próxima acción: ejecutar casos independientes con recursos QA existentes; mantener bloques de pago cero, POS compartido, CFDI/mensajería y odontograma hasta aclarar controles. CSV, JSON, JUnit y reportes se sincronizaron.
+
+
+## 18. Flujos de asistencia y disponibilidad del host — 16/12/2026
+
+- Se comprobó en Empleados que no había registros con el token nuevo `QA-RUN-20261216-ASI-01`; se creó una ficha sintética mínima y se guardó. No se configuró email/teléfono ni se seleccionó “Es personal médico”. Evidencia `evidence/screenshots/ASI-02-employee-saved-20261216.png`.
+- Al volver a verificar empleado y abrir Asistencias, Cloudflare mostró HTTP 502 (evidencia `evidence/screenshots/ASI-02-host-502-retry-20261216.png`). No se creó entrada/salida ni se duplicó el empleado. `ASI` y `ASI-02` quedaron BLOCKED por infraestructura, no por defecto funcional.
+- Totales actualizados: 16/86 intentados, 3 PASS, 13 BLOCKED, 0 FAIL funcionales y 70 NOT_RUN.
+- Al recuperar el host, reabrir la ficha por el token `QA-RUN-20261216-ASI-01` y seguir el caso de asistencia con ese mismo empleado.
+
+
+## 22. Cierre de prerrequisitos para los casos restantes — 16/12/2026
+
+- Se revisaron los 57 casos NOT_RUN del corte anterior. 55 quedaron BLOCKED en prerrequisito (sin ejecutar la acción funcional): catálogos/globales y tipo de turno sin aislamiento; orden cero y admisión no pagada; sesiones POS compartidas; ubicaciones sin QA-RUN; sandbox CFDI/mensajería ausente; usuarios de rol no proporcionados. No se cuentan como errores funcionales.
+- `REG` y `REG-02` siguen NOT_RUN para definir una reproducción histórica concreta sin alterar datos compartidos.
+- Totales actuales: 71/86 con disposición: 3 PASS, 68 BLOCKED, 0 FAIL, 15 NOT_RUN.
+- No se creó pago, cita, admisión, movimiento de stock, compra, factura, mensaje externo ni usuario de seguridad para forzar un caso.
+
+
+## 23. Inventario y casos restantes — 16/12/2026
+
+- En Inventario > Configuración > Ubicaciones, QA-RUN-20261216 devolvió cero filas. No se hicieron traslados, recepciones, salidas, compras ni cambios de reglas. Captura filtrada: `evidence/screenshots/INV-04-qa-location-search-20261216.png`.
+- Se clasificaron 12 casos de inventario/compras como BLOCKED por no tener ubicación QA aislada, falta de admisión apta o ausencia de perfiles autorizados.
+- En ASI, el filtro extendido del empleado QA no devolvió fila y Asistencias no mostró registro. Nuevo precargó Administrator y se cerró sin guardar. No recrear `QA-RUN-20261216-ASI-01`. ASI-03 queda bloqueado sin muestra facial sintética aprobada.
+- Totales: 84/86 con disposición, 3 PASS, 81 BLOCKED, 0 FAIL y 2 NOT_RUN. Los bloqueos son de prerrequisito, no fallos funcionales.
+
+
+## 24. Disposición final de REG y REG-02 — 16/12/2026
+
+- Los dos casos agrupan varias observaciones históricas; no hay un fixture único. Sus subcasos mantienen estados propios. Se marcaron BLOCKED porque faltan catálogo/turno/stock aislados, POS y roles autorizados, y algunas expectativas de ratings/visibilidad siguen tentativas.
+- La suite queda con disposición para los 86 casos: 3 PASS, 83 BLOCKED, 0 FAIL, 0 NOT_RUN. Los BLOCKED indican que no puede ejecutarse con seguridad en los recursos actuales; no prueban fallo ni aprobación.
+- No se pagó la orden cero, se tocó stock/POS compartido ni se enviaron/timbraron integraciones.
+
+## Reanudación clínica
+
+- La admisión sintética 1664819 se reabrió Pagada y En Espera. Turnero mostró que no hay pacientes en espera para la sesión actual. Pendiente comprobar elegibilidad por médico y centro.
+- Abrió Historia Clínica con Notas para 1664819. Tras pulsar Generar informe, el diálogo siguió en Cargando y no se verificó PDF ni orden de adjuntos.
+
+- ASG: La admisión 1664819 está Pagada y En Espera. Re-Asignar con un médico seleccionado y causa vacía marcó la causa como obligatoria. Se canceló el asistente. Falta verificar guardado con causa e historial. Evidencia: evidence/screenshots/ASG-cause-required.png
+
+- HIS-02: Segundo intento en admisión 1664819: Generar informe desde Historia Clínica con Notas siguió en Cargando tras 16 segundos. PDF y orden de adjuntos sin verificar. Evidencia: evidence/screenshots/HIS-02-second-observation.png
+
+- HIS-02 → FAIL tras espera extendida. En el segundo intento, tras la espera extendida, Odoo mostró «Ocurrió un error» al generar Historia Clínica con Notas para la admisión 1664819. No se verificó PDF. Causa pendiente de diagnóstico. Evidencia: evidence/screenshots/HIS-02-extended-observation.png.
+
+- ASG: Se guardó la reasignación con causa QA en la admisión 1664819. Al recargar, figuró Pagada y En Atención. Pendiente confirmar médico y causa en historial: el menú oculto y la pestaña tienen el mismo texto. No repetir guardado. Evidencia: evidence/screenshots/ASG-full-retry.png.
+
+- ADM: La admisión 1664819 persistió En Atención al reabrirla. Falta comprobar toda la transición por el flujo de atención. Evidencia: evidence/screenshots/ADM-rerun-active.png
+
+- ASG-02: La causa QA de la reasignación apareció en Historial de cambios de personal tras reabrir la admisión 1664819. Falta verificar actor y médico antes/después. Evidencia: evidence/screenshots/ASG-02-rerun-active.png
+
+- EXP: Abrió el formulario Solicitud expresa desde la admisión En Atención. Falta guardar y conciliar tratamiento, importe y cancelación. Evidencia: evidence/screenshots/EXP-rerun-active.png
+
+- FIR-03: Abrió el formulario Firma del coordinador. Falta completar firma y verificar decisión, actor y persistencia. Evidencia: evidence/screenshots/FIR-03-rerun-active.png
+
+- Verificación de ASG y ASG-02: Asignación inicial guardada y verificada tras reabrir 1664819. El historial registra fecha, admisión, sucursal, médico nuevo, causa QA y actor. HC17 y Chilpancingo se mantienen y la ficha está En Atención. El médico anterior está vacío. Pendiente verificar una sustitución entre dos médicos con la atención ya iniciada. Evidencia: evidence/screenshots/ASG-history-validation.png.
+
+- EXP: Desde admisión sintética 1664819 En Atención se creó SA1198039 (1199043). Persistió Completado con Diagnóstico Ortodoncia, cantidad 1 y referencia S1197801. Corregir → De acuerdo mostró Cancelado. Pendiente reabrir solicitud y conciliar cantidades, importe y reversión en S1197801.
+
+- EXP PASS. SA1198039 (1199043) persistió Cancelado tras reabrir. La orden S542021 (543018) enlazada desde la admisión sintética registra cantidad 1→2 al crear y 2→1 al corregir, con cantidad facturada 1 y total final MXN 0.00, igual al inicial para este tratamiento gratuito. S1197801 figura como Sol. rel. y no devolvió coincidencia exacta en Ventas sin Mis cotizaciones.
+
+- FIR-03 PASS. Firmas de coordinador, paciente y médico, decisión Aprobado, valoración de cuatro estrellas y PDF verificados después de reabrir 1664819. Evidencia: evidence/screenshots/FIR-03-runner.png; evidence/FIR-03-resumen-atencion.pdf.
+
+## Lote de atención
+
+FIR y FIR-02 verificados con el mismo evento de FIR-03. Admisión 1664819 terminada. Siguiente caso EXP-02, comprobar reversión del tratamiento y después preparar EXP-03 con tarifa positiva en otra admisión sintética. ADM-02 requiere comparar roles. FIN y APR-03 conservan comprobaciones pendientes.

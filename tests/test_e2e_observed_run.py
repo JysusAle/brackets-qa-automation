@@ -18,9 +18,10 @@ def campaign_ids():
 def test_current_campaign_patient_sale_and_admission_are_linked(page, qa_config):
     """Verify the current synthetic records without creating or changing data."""
     ids = campaign_ids()
-    LoginPage(page).login(
-        qa_config["QA_URL"], qa_config["QA_USER"], qa_config["QA_PASSWORD"]
-    )
+    # Select the authorized QA database directly, avoiding the disabled DB manager.
+    base_url = qa_config["QA_URL"].split("/web/login", 1)[0]
+    login_url = f"{base_url}/web/login?db={qa_config['QA_DB']}"
+    LoginPage(page).login(login_url, qa_config["QA_USER"], qa_config["QA_PASSWORD"])
     LoginPage(page).assert_authenticated()
 
     patient = CampaignPatientPage(page)

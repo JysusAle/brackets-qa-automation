@@ -51,3 +51,30 @@ La prueba `test_e2e_observed_run.py` es una comprobación de solo lectura del re
 Para reconstruir informes desde los CSV/progreso: ejecutar `python utils/generate_report.py`; después compilar `reports/reporte_qa.tex` con `pdflatex -interaction=nonstopmode reporte_qa.tex` dos veces desde `reports/`.
 
 No se declara la campaña aprobada: los flujos de pago, atención, inventario, firmas y cierre permanecen pendientes o bloqueados. La disponibilidad de selectores en pantalla no cuenta como éxito funcional.
+
+### Ejecutor secuencial de campaña
+
+Desde este directorio y con las dependencias del entorno virtual instaladas:
+
+```bash
+.venv/bin/python run_campaign.py --pending --headed --slow-mo 300 --continue-on-failure
+```
+
+El ejecutor usa Chromium local visible y las credenciales de `.env` o del
+entorno. Guarda cada intento en `progress.json` bajo `campaign_runner` y
+actualiza los reportes al acabar la suite. El CSV conserva el resultado integral
+de cada caso. Un intento de verificación parcial no lo cambia a PASS.
+
+La suite registrada verifica aspectos de ADM-02 y FIR-03 sobre la admisión
+sintética 1664819. El ejecutor enumera los casos pendientes sin automatización en
+`campaign_runner.unimplemented_pending`. Al reiniciar repite las verificaciones
+de lectura sin volver a firmar ni crear registros.
+
+### Selección y recuperación de la campaña
+
+- `.venv/bin/python run_campaign.py --list` muestra la matriz por suite. Un asterisco indica que hay una función registrada.
+- `.venv/bin/python run_campaign.py --pending --headed --slow-mo 100 --continue-on-failure` recorre los casos abiertos con función registrada.
+- `--all` incluye casos con resultado concluyente. `--suite compras` y `--case COM` acotan la selección.
+- `--resume` retoma la cola guardada en progress.json, incluido el caso interrumpido. Los flujos con escrituras deben reconciliar sus registros antes de repetirlas.
+- `--report` genera los informes al finalizar. Sin esta opción solo se guardan resultados, capturas y progreso.
+- El código de salida es 1 ante FAIL o ERROR y 2 si faltan implementaciones en la selección. Los casos sin implementación conservan su estado funcional.

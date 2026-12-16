@@ -3,259 +3,263 @@
     "total": 86,
     "original": 85,
     "additional": 1,
-    "attempted": 8,
-    "passed": 2,
-    "failed": 0,
-    "blocked": 6,
-    "not_run": 78
+    "attempted": 28,
+    "passed": 11,
+    "failed": 1,
+    "blocked": 10,
+    "not_run": 48,
+    "in_progress": 16,
+    "errors": 0
   },
-  "environment": "QA autenticado en mig19_qa_demo mediante .env; casos ejecutados manualmente con Playwright MCP. Pytest/Playwright Python no disponible local por instalación bloqueada por DNS.",
+  "environment": "Chromium local headed (headless=False, slow_mo=300). BLOCKED indica prerrequisito no disponible, no fallo funcional; recursos compartidos y llamadas externas no se mutaron.",
   "tests": [
     {
       "nodeid": "CFG",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "CTR",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "ESP",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "REC",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "MED",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "PAC",
-      "outcome": "pass",
+      "outcome": "passed",
       "result": "PASS: Paciente QA-RUN-20261216-P01 Sintetico (ID 658685, HC17) creado y reconsultado después de navegar/recargar; registro persistente con flag Es paciente. Solo datos de prueba.",
       "evidence": [
         "evidence/screenshots/PAC-001-patient-persisted-20261216.png"
-      ]
+      ],
+      "reason": ""
     },
     {
       "nodeid": "ODO",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. BLOCKED: en P02 se seleccionó el tipo Adulto y persistió tras recargar; el odontograma inicial/nuevo abrió y mostró “No records”. Se intentó una marca sintética en el diente 18 y guardar, pero tras guardar/recargar no apareció marca ni registro en General History. No se confirma defecto funcional; la creación/persistencia quedó bloqueada por el control/editor visible.",
+      "reason": "Antecedente del corte anterior. BLOCKED: en P02 se seleccionó el tipo Adulto y persistió tras recargar; el odontograma inicial/nuevo abrió y mostró “No records”. Se intentó una marca sintética en el diente 18 y guardar, pero tras guardar/recargar no apareció marca ni registro en General History. No se confirma defecto funcional; la creación/persistencia quedó bloqueada por el control/editor visible."
     },
     {
       "nodeid": "CIT",
-      "outcome": "blocked",
-      "result": "Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago.",
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago.",
       "evidence": [
         "evidence/screenshots/CIT-001-confirmed-20261216.png",
         "evidence/screenshots/CIT-001-patient-relations-20261216.png",
         "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
         "evidence/screenshots/E2E-01-admission-list-20261216.png"
       ],
-      "reason": "Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago."
+      "reason": "Antecedente del corte anterior. Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago."
     },
     {
       "nodeid": "CIT-LIM",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita."
     },
     {
       "nodeid": "AUS",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el único turno sintético disponible es el P01 del 17/12/2026 y sigue siendo registro existente; el caso depende del cron/fecha de ausencia. No se duplicó, canceló ni alteró ese turno.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el único turno sintético disponible es el P01 del 17/12/2026 y sigue siendo registro existente; el caso depende del cron/fecha de ausencia. No se duplicó, canceló ni alteró ese turno."
     },
     {
       "nodeid": "POS",
-      "outcome": "blocked",
-      "result": "BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida.",
+      "outcome": "not_run",
+      "result": "Antecedente del corte anterior. BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida.",
       "evidence": [
         "Observación del tablero POS en sesión QA, 2026-12-16",
         "captura omitida para no exponer saldos de sesiones preexistentes."
       ],
-      "reason": "BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida."
+      "reason": "Antecedente del corte anterior. BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida."
     },
     {
       "nodeid": "CAJ",
-      "outcome": "blocked",
-      "result": "BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes.",
+      "outcome": "not_run",
+      "result": "Antecedente del corte anterior. BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes.",
       "evidence": [
         "Observación del tablero POS en sesión QA, 2026-12-16",
         "captura omitida para no exponer saldos de sesiones preexistentes."
       ],
-      "reason": "BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes."
+      "reason": "Antecedente del corte anterior. BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes."
     },
     {
       "nodeid": "PAG",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): la orden sintética S542021 tiene total $0.00 MXN y no puede pagarse según las reglas de la campaña. No se registró pago.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): la orden sintética S542021 tiene total $0.00 MXN y no puede pagarse según las reglas de la campaña. No se registró pago."
     },
     {
       "nodeid": "TUR",
-      "outcome": "blocked",
-      "result": "BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena.",
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. La admisión sintética 1664819 se reabrió Pagada y En Espera. Turnero mostró que no hay pacientes en espera para la sesión actual. Pendiente comprobar elegibilidad por médico y centro.",
       "evidence": [
         "evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png"
       ],
-      "reason": "BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena."
+      "reason": "Antecedente del corte anterior. La admisión sintética 1664819 se reabrió Pagada y En Espera. Turnero mostró que no hay pacientes en espera para la sesión actual. Pendiente comprobar elegibilidad por médico y centro."
     },
     {
       "nodeid": "ADM",
-      "outcome": "blocked",
-      "result": "Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico.",
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. La admisión 1664819 persistió En Atención al reabrirla. Falta comprobar toda la transición por el flujo de atención.",
       "evidence": [
         "evidence/screenshots/ADM-001-registered-unpaid-20261216.png"
       ],
-      "reason": "Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico."
+      "reason": "Antecedente del corte anterior. La admisión 1664819 persistió En Atención al reabrirla. Falta comprobar toda la transición por el flujo de atención."
     },
     {
       "nodeid": "ASG",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. Asignación inicial guardada y verificada tras reabrir 1664819. El historial registra fecha, admisión, sucursal, médico nuevo, causa QA y actor. HC17 y Chilpancingo se mantienen y la ficha está En Atención. El médico anterior está vacío. Pendiente verificar una sustitución entre dos médicos con la atención ya iniciada.",
+      "reason": "Antecedente del corte anterior. Asignación inicial guardada y verificada tras reabrir 1664819. El historial registra fecha, admisión, sucursal, médico nuevo, causa QA y actor. HC17 y Chilpancingo se mantienen y la ficha está En Atención. El médico anterior está vacío. Pendiente verificar una sustitución entre dos médicos con la atención ya iniciada."
     },
     {
       "nodeid": "EXP",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "SA1198039 (1199043) persistió Cancelado tras reabrir. La orden S542021 (543018) enlazada desde la admisión sintética registra cantidad 1→2 al crear y 2→1 al corregir, con cantidad facturada 1 y total final MXN 0.00, igual al inicial para este tratamiento gratuito. S1197801 figura como Sol. rel. y no devolvió coincidencia exacta en Ventas sin Mis cotizaciones.",
+      "reason": ""
     },
     {
       "nodeid": "INS",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: la solicitud express necesita salida vinculada a atención y stock QA; la admisión P01 sigue Registrado/No Pagada y no hay ubicación aislada. No se creó solicitud ni se descontó existencia.",
+      "reason": "Antecedente del corte anterior. BLOCKED: la solicitud express necesita salida vinculada a atención y stock QA; la admisión P01 sigue Registrado/No Pagada y no hay ubicación aislada. No se creó solicitud ni se descontó existencia."
     },
     {
       "nodeid": "SAL",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "Salida 400271 completada para paciente sintético P01. Origen clínica QA-RUN, destino clientes. Una unidad descontada tras validar, existencia 3→2.",
+      "reason": ""
     },
     {
       "nodeid": "TRA",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "SKU sintético QA-RUN STOCK COBERTURA, transferencia 400269 hecha. Tres unidades salieron de Central y llegaron a Tránsito. Saldos 6/0/0 → 3/3/0.",
+      "reason": ""
     },
     {
       "nodeid": "RUT",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: no hay ubicaciones QA-RUN de origen/tránsito/clínica visibles. No se creó ni procesó transferencia en ubicaciones compartidas.",
+      "reason": "Antecedente del corte anterior. BLOCKED: no hay ubicaciones QA-RUN de origen/tránsito/clínica visibles. No se creó ni procesó transferencia en ubicaciones compartidas."
     },
     {
       "nodeid": "REA",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: no hay ubicación/producto QA aislados para cambiar mínimos/máximos y recibir stock. No se modificaron reglas ni existencias.",
+      "reason": "Antecedente del corte anterior. BLOCKED: no hay ubicación/producto QA aislados para cambiar mínimos/máximos y recibir stock. No se modificaron reglas ni existencias."
     },
     {
       "nodeid": "COM",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: confirmar/recibir una compra afectaría stock del almacén. No se encontró ubicación QA-RUN; no se usó almacén/proveedor/producto compartidos.",
+      "reason": "Antecedente del corte anterior. BLOCKED: confirmar/recibir una compra afectaría stock del almacén. No se encontró ubicación QA-RUN; no se usó almacén/proveedor/producto compartidos."
     },
     {
       "nodeid": "FIR",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "Admisión 1664819: tres firmas con fechas, aprobación con usuario, cuatro estrellas y comentario persistentes. PDF único asociado con paciente P01 verificado mediante extracción de texto.",
+      "reason": ""
     },
     {
       "nodeid": "APR",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión."
     },
     {
       "nodeid": "FIN",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Cierre y venta única persistentes. Falta comprobar tiempos y rechazo de dependencias incompletas. Venta sintética confirmada con total cero.",
+      "reason": "Cierre y venta única persistentes. Falta comprobar tiempos y rechazo de dependencias incompletas. Venta sintética confirmada con total cero."
     },
     {
       "nodeid": "HIS",
-      "outcome": "pass",
+      "outcome": "passed",
       "result": "PASS: se generó Historia clínica .pdf desde la admisión sintética. El PDF descargado contiene el nombre de QA-RUN-20261216-P01 y HC17; no se enviaron documentos externamente.",
       "evidence": [
         "evidence/screenshots/HIS-001-report-first-page-1.png",
         "evidence/Historia-clinica-QA-RUN-20261216-P01.pdf"
-      ]
+      ],
+      "reason": ""
     },
     {
       "nodeid": "FAC",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "reason": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo."
     },
     {
       "nodeid": "FAG",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero."
     },
     {
       "nodeid": "DEV",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero."
     },
     {
       "nodeid": "MON",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo."
     },
     {
       "nodeid": "ASI",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. BLOCKED: el formulario mostró el empleado QA-RUN-20261216-ASI-01 tras Guardar, pero al reabrir Empleados y filtrar token no apareció una fila tras espera extendida. Asistencias filtrada también quedó vacía; entrada/salida no ejecutadas. No recrear hasta reconciliar.",
+      "reason": "Antecedente del corte anterior. BLOCKED: el formulario mostró el empleado QA-RUN-20261216-ASI-01 tras Guardar, pero al reabrir Empleados y filtrar token no apareció una fila tras espera extendida. Asistencias filtrada también quedó vacía; entrada/salida no ejecutadas. No recrear hasta reconciliar."
     },
     {
       "nodeid": "REC-FAC",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "CHAT",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "reason": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo."
     },
     {
       "nodeid": "PER",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.",
+      "reason": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas."
     },
     {
       "nodeid": "REG",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (caso compuesto): las observaciones históricas abarcan agenda, catálogo, POS, inventario y permisos; no hay un escenario único ni un recurso QA aislado para reproducirlas todas. Las subpartes ya ejecutadas conservan sus resultados individuales; el resto depende de los prerrequisitos documentados. No se infiere defecto de notas históricas.",
+      "reason": "Antecedente del corte anterior. BLOCKED (caso compuesto): las observaciones históricas abarcan agenda, catálogo, POS, inventario y permisos; no hay un escenario único ni un recurso QA aislado para reproducirlas todas. Las subpartes ya ejecutadas conservan sus resultados individuales; el resto depende de los prerrequisitos documentados. No se infiere defecto de notas históricas."
     },
     {
       "nodeid": "E2E-01",
-      "outcome": "blocked",
-      "result": "Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre.",
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre.",
       "evidence": [
         "evidence/screenshots/CIT-001-confirmed-20261216.png",
         "evidence/screenshots/CIT-001-patient-relations-20261216.png",
@@ -263,301 +267,314 @@
         "evidence/screenshots/E2E-01-admission-list-20261216.png",
         "evidence/screenshots/ADM-001-registered-unpaid-20261216.png"
       ],
-      "reason": "Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre."
+      "reason": "Antecedente del corte anterior. Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre."
     },
     {
       "nodeid": "E2E-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas."
     },
     {
       "nodeid": "E2E-03",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas."
     },
     {
       "nodeid": "E2E-04",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas."
     },
     {
       "nodeid": "E2E-05",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas."
     },
     {
       "nodeid": "E2E-06",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.",
+      "reason": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas."
     },
     {
       "nodeid": "CFG-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "ESP-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "RES-01",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. BLOCKED: en Crear turno médico desde el paciente sintético P02, el selector Tipo de turno buscado por “Diagnóstico” ofreció únicamente Crear “Diagnóstico” y Crear y editar; no apareció un tipo existente. No se creó un tipo global ni se reservó un turno. No se pudo validar disponibilidad de slots.",
+      "reason": "Antecedente del corte anterior. BLOCKED: en Crear turno médico desde el paciente sintético P02, el selector Tipo de turno buscado por “Diagnóstico” ofreció únicamente Crear “Diagnóstico” y Crear y editar; no apareció un tipo existente. No se creó un tipo global ni se reservó un turno. No se pudo validar disponibilidad de slots."
     },
     {
       "nodeid": "MED-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida."
     },
     {
       "nodeid": "PAC-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "PASS: se creó y reabrió el paciente sintético QA-RUN-20261216-P02 Sintetico (ID 658689, HC24). Es paciente permanece marcado; nombre y apellidos persisten. No aparecen Razón social ni Nombre de empresa; el vínculo de compañía está vacío. Sin teléfono ni correo real. Evidencia: evidence/screenshots/PAC-02-persisted-detail-20261216.png.",
+      "reason": "",
+      "evidence": [
+        "evidence/screenshots/PAC-02-persisted-detail-20261216.png"
+      ]
     },
     {
       "nodeid": "ODO-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. BLOCKED: el paciente sintético QA-RUN P02 (ID 658689, HC24) conserva Tipo de odontograma Adulto después de recargar. La vista Inicial/New se abrió; General History mostró “No records”. Se intentó registrar una marca sintética en diente 18 y guardar, pero tras recargar no quedó marca ni historial visible. No se atribuye aún a defecto de aplicación.",
+      "reason": "Antecedente del corte anterior. BLOCKED: el paciente sintético QA-RUN P02 (ID 658689, HC24) conserva Tipo de odontograma Adulto después de recargar. La vista Inicial/New se abrió; General History mostró “No records”. Se intentó registrar una marca sintética en diente 18 y guardar, pero tras recargar no quedó marca ni historial visible. No se atribuye aún a defecto de aplicación."
     },
     {
       "nodeid": "CIT-04",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita."
     },
     {
       "nodeid": "CIT-05",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita."
     },
     {
       "nodeid": "CIT-06",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita."
     },
     {
       "nodeid": "CIT-07",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita."
     },
     {
       "nodeid": "CIT-08",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita."
     },
     {
       "nodeid": "CIT-09",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita."
     },
     {
       "nodeid": "POS-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja."
     },
     {
       "nodeid": "POS-03",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja."
     },
     {
       "nodeid": "CAJ-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "La búsqueda de sesiones abiertas identificadas QA-RUN devolvió cero. El criterio exige caja aislada de campaña antes de operar.",
+      "reason": "La búsqueda de sesiones abiertas identificadas QA-RUN devolvió cero. El criterio exige caja aislada de campaña antes de operar."
     },
     {
       "nodeid": "TUR-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión."
     },
     {
       "nodeid": "ADM-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Paciente sintético, centro y estado persistieron. Falta comparar editabilidad con un usuario de clínica y un estado distinto.",
+      "reason": "Paciente sintético, centro y estado persistieron. Falta comparar editabilidad con un usuario de clínica y un estado distinto."
     },
     {
       "nodeid": "ASG-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. Asignación inicial guardada y verificada tras reabrir 1664819. El historial registra fecha, admisión, sucursal, médico nuevo, causa QA y actor. HC17 y Chilpancingo se mantienen y la ficha está En Atención. El médico anterior está vacío. Pendiente verificar una sustitución entre dos médicos con la atención ya iniciada.",
+      "reason": "Antecedente del corte anterior. Asignación inicial guardada y verificada tras reabrir 1664819. El historial registra fecha, admisión, sucursal, médico nuevo, causa QA y actor. HC17 y Chilpancingo se mantienen y la ficha está En Atención. El médico anterior está vacío. Pendiente verificar una sustitución entre dos médicos con la atención ya iniciada."
     },
     {
       "nodeid": "EXP-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "SA1198039 cancelada tras reabrir. En S542021 la cantidad volvió de 2 a 1, queda una unidad facturada y el total coincide con el inicial de MXN 0.00. La admisión conserva únicamente el tratamiento de la solicitud original SA1198038. Importe positivo corresponde a EXP-03.",
+      "reason": ""
     },
     {
       "nodeid": "EXP-03",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión."
     },
     {
       "nodeid": "INV-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: necesita admisión apta y stock QA. La admisión sintética existente sigue Registrado/No Pagada y no hay ubicación QA aislada; no se generó picking.",
+      "reason": "Antecedente del corte anterior. BLOCKED: necesita admisión apta y stock QA. La admisión sintética existente sigue Registrado/No Pagada y no hay ubicación QA aislada; no se generó picking."
     },
     {
       "nodeid": "INV-03",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: no hay atención clínica válida ni ubicación/producto QA aislados para probar insumos facturables; no se creó salida ni se alteró total.",
+      "reason": "Antecedente del corte anterior. BLOCKED: no hay atención clínica válida ni ubicación/producto QA aislados para probar insumos facturables; no se creó salida ni se alteró total."
     },
     {
       "nodeid": "INV-04",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "Transferencias [400269, 400270] hechas. Mismo SKU y tres unidades por tramo Central → Tránsito → Clínica. Saldo final 3/0/3 verificado en existencias.",
+      "reason": ""
     },
     {
       "nodeid": "INV-05",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: no hay ubicaciones/productos QA aislados para reabastecimiento. No se cambiaron mínimos/máximos ni se recibió compra.",
+      "reason": "Antecedente del corte anterior. BLOCKED: no hay ubicaciones/productos QA aislados para reabastecimiento. No se cambiaron mínimos/máximos ni se recibió compra."
     },
     {
       "nodeid": "INV-06",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED: requiere perfiles autorizados para clínicas A/B; solo se configuró credencial admin de campaña y no hay usuarios QA alternos aprobados. No se probó acceso cruzado.",
+      "reason": "BLOCKED: requiere perfiles autorizados para clínicas A/B; solo se configuró credencial admin de campaña y no hay usuarios QA alternos aprobados. No se probó acceso cruzado."
     },
     {
       "nodeid": "COM-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED: no se recibió orden de compra porque no hay ubicación de destino QA-RUN identificada. Se preservó el stock existente y no se confirmó compra.",
+      "reason": "Antecedente del corte anterior. BLOCKED: no se recibió orden de compra porque no hay ubicación de destino QA-RUN identificada. Se preservó el stock existente y no se confirmó compra."
     },
     {
       "nodeid": "APR-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Aprobación persistente con actor y fecha en 1664819. Falta ejercicio de rechazo y cotejo con registro fuente de aprobación.",
+      "reason": "Aprobación persistente con actor y fecha en 1664819. Falta ejercicio de rechazo y cotejo con registro fuente de aprobación."
     },
     {
       "nodeid": "APR-03",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "1664819: dominios de cuatro estrellas y aprobado incluyen la ficha. Rechazado y tres estrellas la excluyen. Pendiente comprobar filtros desde el menú de lista.",
+      "reason": "1664819: dominios de cuatro estrellas y aprobado incluyen la ficha. Rechazado y tres estrellas la excluyen. Pendiente comprobar filtros desde el menú de lista."
     },
     {
       "nodeid": "FIR-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "Admisión 1664819: tres firmas con fechas, aprobación con usuario, cuatro estrellas y comentario persistentes. PDF único asociado con paciente P01 verificado mediante extracción de texto.",
+      "reason": ""
     },
     {
       "nodeid": "FIR-03",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "passed",
+      "result": "Firmas de coordinador, paciente y médico, decisión Aprobado, valoración de cuatro estrellas y PDF verificados después de reabrir 1664819.",
+      "reason": ""
     },
     {
       "nodeid": "HIS-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "failed",
+      "result": "En el segundo intento, tras la espera extendida, Odoo mostró «Ocurrió un error» al generar Historia Clínica con Notas para la admisión 1664819. No se verificó PDF. Causa pendiente de diagnóstico.",
+      "reason": "En el segundo intento, tras la espera extendida, Odoo mostró «Ocurrió un error» al generar Historia Clínica con Notas para la admisión 1664819. No se verificó PDF. Causa pendiente de diagnóstico.",
+      "evidence": [
+        "evidence/screenshots/HIS-02-admission-unavailable-20261216.png"
+      ]
     },
     {
       "nodeid": "FAC-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "reason": "Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo."
     },
     {
       "nodeid": "FAC-03",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "reason": "Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo."
     },
     {
       "nodeid": "FAG-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero."
     },
     {
       "nodeid": "DEV-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "reason": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero."
     },
     {
       "nodeid": "MON-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo."
     },
     {
       "nodeid": "MON-03",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.",
+      "reason": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo."
     },
     {
       "nodeid": "ASI-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. BLOCKED: ficha QA-RUN-20261216-ASI-01 mostrada tras Guardar, pero la reconsulta del listado quedó vacía. Asistencias no tiene fila del token; Nuevo precargó Administrator y se cerró el borrador sin guardar. No duplicar ficha.",
+      "reason": "Antecedente del corte anterior. BLOCKED: ficha QA-RUN-20261216-ASI-01 mostrada tras Guardar, pero la reconsulta del listado quedó vacía. Asistencias no tiene fila del token; Nuevo precargó Administrator y se cerró el borrador sin guardar. No duplicar ficha."
     },
     {
       "nodeid": "ASI-03",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED: Face Recognition requiere foto de referencia y muestra ficticia autorizada. No existe muestra aprobada en esta campaña; no se subió foto ni cambió la configuración facial.",
+      "reason": "BLOCKED: Face Recognition requiere foto de referencia y muestra ficticia autorizada. No existe muestra aprobada en esta campaña; no se subió foto ni cambió la configuración facial."
     },
     {
       "nodeid": "CHAT-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "reason": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo."
     },
     {
       "nodeid": "PER-02",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.",
+      "reason": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas."
     },
     {
       "nodeid": "PER-03",
-      "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "outcome": "blocked",
+      "result": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.",
+      "reason": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas."
     },
     {
       "nodeid": "REG-02",
       "outcome": "not_run",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+      "result": "Antecedente del corte anterior. BLOCKED (caso compuesto): QR/precio dependen de venta y caja POS de QA; insumos/calendario/aprobaciones dependen de admisión activa, stock y roles. La orden existente es $0.00, POS/stock no están aislados y los criterios de calificación/visibilidad son notas históricas/tentativas. Sin escenario seguro completo; se conservan resultados por subcaso y no se reporta FAIL.",
+      "reason": "Antecedente del corte anterior. BLOCKED (caso compuesto): QR/precio dependen de venta y caja POS de QA; insumos/calendario/aprobaciones dependen de admisión activa, stock y roles. La orden existente es $0.00, POS/stock no están aislados y los criterios de calificación/visibilidad son notas históricas/tentativas. Sin escenario seguro completo; se conservan resultados por subcaso y no se reporta FAIL."
     },
     {
       "nodeid": "AUTO-E2E-READONLY",
-      "outcome": "not_run",
-      "result": "No ejecutado; el script está implementado pero faltan pytest/playwright Python en el runtime anterior. Pendiente de validar en otra estación.",
-      "reason": "No ejecutado; el script está implementado pero faltan pytest/playwright Python en el runtime anterior. Pendiente de validar en otra estación."
+      "outcome": "in_progress",
+      "result": "Antecedente del corte anterior. Parcial/BLOCKED: desde la raíz indicada, el login respondió y la autenticación tuvo éxito en Chromium local headed. Se verificó el paciente sintético con 1 venta y 1 reunión; venta S542021 vinculada con línea Diagnostico Ortodoncia y total $0.00 MXN. La etapa visible actual es “Orden de venta”, en discrepancia con la cotización descrita en el checkpoint anterior. La admisión 1664819 muestra Registrado y el tratamiento correcto, pero su formulario no muestra el campo “No Pagada”; no se pudo confirmar el estado de pago desde la lista. No se pagó ni modificó ningún registro. Resultado bloqueado hasta validar ese campo en la vista correcta y reconciliar el estado de la venta.",
+      "reason": "Antecedente del corte anterior. Parcial/BLOCKED: desde la raíz indicada, el login respondió y la autenticación tuvo éxito en Chromium local headed. Se verificó el paciente sintético con 1 venta y 1 reunión; venta S542021 vinculada con línea Diagnostico Ortodoncia y total $0.00 MXN. La etapa visible actual es “Orden de venta”, en discrepancia con la cotización descrita en el checkpoint anterior. La admisión 1664819 muestra Registrado y el tratamiento correcto, pero su formulario no muestra el campo “No Pagada”; no se pudo confirmar el estado de pago desde la lista. No se pagó ni modificó ningún registro. Resultado bloqueado hasta validar ese campo en la vista correcta y reconciliar el estado de la venta.",
+      "evidence": [
+        "evidence/screenshots/AUTO-E2E-READONLY-root-reload-20261216.png",
+        "evidence/screenshots/AUTO-E2E-READONLY-login-20261216.png",
+        "evidence/screenshots/AUTO-E2E-READONLY-patient-20261216.png",
+        "evidence/screenshots/AUTO-E2E-READONLY-sale-20261216.png",
+        "evidence/screenshots/AUTO-E2E-READONLY-retry-error-20261216.png"
+      ]
     }
   ]
 }

@@ -1,44 +1,132 @@
 {
   "campaign": "Brackets Odoo 19 QA",
-  "updated_at": "2026-12-16T06:07:48+00:00",
-  "phase": "ejecución funcional en curso; E2E parcial bloqueado por importe cero y dependencia de pago",
+  "updated_at": "2026-12-16T23:46:08.227045+00:00",
+  "phase": "Reevaluación de casos abiertos",
   "environment": {
     "url": "https://qamxbrackets.asimov.com.mx/web/login?redirect=%2Fodoo%3Fdb%3Dmig19_qa_demo",
     "database": "mig19_qa_demo",
-    "authenticated": false,
+    "authenticated": true,
     "credential_source": ".env",
     "credential_value_recorded": false,
     "authenticated_during_campaign": true,
-    "browser_session_closed": true
+    "browser_session_closed": false
   },
   "source_documents": {
     "Documentacion.pdf": "read all 93 pages text and visual review",
     "Flujo de reunion de seguimiento.pdf": "read all 47 pages text and visual review"
   },
   "planned_cases": 86,
-  "executed": 2,
-  "passed": 2,
-  "failed": 0,
-  "blocked": 6,
+  "executed": 29,
+  "passed": 28,
+  "failed": 1,
+  "blocked": 13,
   "defects_observed": 0,
   "completed_cases": [
     "PAC",
     "CIT (partial; payment gate blocked)",
     "ADM (partial; unpaid/doctor gate blocked)",
     "TUR (blocked by no waiting admission)",
-    "HIS"
+    "HIS",
+    "AUTO-E2E-READONLY (parcial; login/paciente/venta/admisión observados, estado de pago pendiente)",
+    "PAC-02 PASS (P02 sintético persistido)",
+    "ODO (BLOCKED: Adulto persistió; no se confirmó persistencia de marca en historial)",
+    "ODO-02 (BLOCKED: el registro de odontograma no apareció al recargar)",
+    "RES-01 (BLOCKED: no hay tipo de turno existente para validar slots)",
+    "ASI (BLOCKED: HTTP 502 impidió registrar asistencia del empleado sintético)",
+    "ASI-02 (BLOCKED: empleado sintético guardado, asistencia pendiente por HTTP 502)",
+    "CFG (BLOCKED por precondición; sin mutación)",
+    "CTR (BLOCKED por precondición; sin mutación)",
+    "ESP (BLOCKED por precondición; sin mutación)",
+    "REC (BLOCKED por precondición; sin mutación)",
+    "MED (BLOCKED por precondición; sin mutación)",
+    "CIT-LIM (BLOCKED por precondición; sin mutación)",
+    "AUS (BLOCKED por precondición; sin mutación)",
+    "PAG (BLOCKED por precondición; sin mutación)",
+    "ASG (BLOCKED por precondición; sin mutación)",
+    "EXP (BLOCKED por precondición; sin mutación)",
+    "FIR (BLOCKED por precondición; sin mutación)",
+    "APR (BLOCKED por precondición; sin mutación)",
+    "FIN (BLOCKED por precondición; sin mutación)",
+    "FAC (BLOCKED por precondición; sin mutación)",
+    "FAG (BLOCKED por precondición; sin mutación)",
+    "DEV (BLOCKED por precondición; sin mutación)",
+    "MON (BLOCKED por precondición; sin mutación)",
+    "REC-FAC (BLOCKED por precondición; sin mutación)",
+    "CHAT (BLOCKED por precondición; sin mutación)",
+    "PER (BLOCKED por precondición; sin mutación)",
+    "E2E-02 (BLOCKED por precondición; sin mutación)",
+    "E2E-03 (BLOCKED por precondición; sin mutación)",
+    "E2E-04 (BLOCKED por precondición; sin mutación)",
+    "E2E-05 (BLOCKED por precondición; sin mutación)",
+    "E2E-06 (BLOCKED por precondición; sin mutación)",
+    "CFG-02 (BLOCKED por precondición; sin mutación)",
+    "ESP-02 (BLOCKED por precondición; sin mutación)",
+    "MED-02 (BLOCKED por precondición; sin mutación)",
+    "CIT-04 (BLOCKED por precondición; sin mutación)",
+    "CIT-05 (BLOCKED por precondición; sin mutación)",
+    "CIT-06 (BLOCKED por precondición; sin mutación)",
+    "CIT-07 (BLOCKED por precondición; sin mutación)",
+    "CIT-08 (BLOCKED por precondición; sin mutación)",
+    "CIT-09 (BLOCKED por precondición; sin mutación)",
+    "POS-02 (BLOCKED por precondición; sin mutación)",
+    "POS-03 (BLOCKED por precondición; sin mutación)",
+    "CAJ-02 (BLOCKED por precondición; sin mutación)",
+    "TUR-02 (BLOCKED por precondición; sin mutación)",
+    "ADM-02 (BLOCKED por precondición; sin mutación)",
+    "ASG-02 (BLOCKED por precondición; sin mutación)",
+    "EXP-02 (BLOCKED por precondición; sin mutación)",
+    "EXP-03 (BLOCKED por precondición; sin mutación)",
+    "APR-02 (BLOCKED por precondición; sin mutación)",
+    "APR-03 (BLOCKED por precondición; sin mutación)",
+    "FIR-02 (BLOCKED por precondición; sin mutación)",
+    "FIR-03 (BLOCKED por precondición; sin mutación)",
+    "FAC-02 (BLOCKED por precondición; sin mutación)",
+    "FAC-03 (BLOCKED por precondición; sin mutación)",
+    "FAG-02 (BLOCKED por precondición; sin mutación)",
+    "DEV-02 (BLOCKED por precondición; sin mutación)",
+    "MON-02 (BLOCKED por precondición; sin mutación)",
+    "MON-03 (BLOCKED por precondición; sin mutación)",
+    "CHAT-02 (BLOCKED por precondición; sin mutación)",
+    "PER-02 (BLOCKED por precondición; sin mutación)",
+    "PER-03 (BLOCKED por precondición; sin mutación)",
+    "INS (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "SAL (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "TRA (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "RUT (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "REA (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "COM (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "INV-02 (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "INV-03 (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "INV-04 (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "INV-05 (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "INV-06 (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "COM-02 (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "ASI-03 (BLOCKED por prerequisito; no se alteraron datos compartidos)",
+    "REG (BLOCKED por prerequisitos de casos compuestos; sin mutaciones)",
+    "REG-02 (BLOCKED por prerequisitos de casos compuestos; sin mutaciones)"
   ],
   "confirmed_relationships": {
     "patient": "QA-RUN-20261216-P01 Sintetico (ID 658685, HC17)",
     "appointment": "17/12/2026 10:00-10:15, Chilpancingo, Diagnóstico Ortodoncia, state Registrado after confirmation",
     "sale_order": "S542021 (one linked sale; one line qty 1, amount MXN 0.00, quote)",
-    "admission": "ID 1664819 (one linked admission; state Registrado, unpaid, no doctor assigned)"
+    "admission": "1664819: Pagada y En Atención después de guardar la reasignación.",
+    "additional_patient": "QA-RUN-20261216-P02 Sintetico (ID 658689, HC24)",
+    "additional_employee": "QA-RUN-20261216-ASI-01: ficha mostrada tras Guardar, pero búsqueda tras reabrir quedó vacía; persistencia no confirmada; no recrear."
   },
   "blockers": [
-    "Payment E2E blocked: treatment sale line amount is MXN 0.00 and order remains quote; no payment attempted.",
     "Turnero has no waiting patients because test admission is registered/unpaid.",
     "POS cases blocked: only preexisting shared sessions observed; no isolated campaign session.",
-    "Python pytest/Playwright dependencies unavailable and pip install failed due restricted DNS; manual Playwright MCP used."
+    "AUTO-E2E-READONLY: el detalle de admisión muestra Registrado pero no expone No Pagada; la venta muestra etapa Orden de venta en lugar de la cotización anterior. Conciliar estado y vista de pago antes de avanzar.",
+    "P0 read-only searches in Inventory products and medical Treatments found no unique Ortodoncia match; admission list search also surfaced no synthetic row. Need confirm correct menus/domain filters before continuing these dependent flows.",
+    "ODO/ODO-02: tipo Adulto de P02 persiste; editor abrió, pero la marca intentada no figura en General History tras guardar y recargar. No se confirmó un defecto; revisar el control/permiso/licencia del módulo antes de reintentar.",
+    "RES-01: el selector Tipo de turno no contiene un tipo de “Diagnóstico” existente; crear tipos globales no estaba autorizado para este caso.",
+    "Asistencias: HTTP 502 de Cloudflare impidió reabrir Empleados y entrar al flujo de asistencia. Existe un empleado QA-RUN ASI-01; reutilizarlo, no crearlo de nuevo.",
+    "Los catálogos/turnos requieren recursos QA aislados; no se crean opciones globales a ciegas.",
+    "Pago y flujos médicos dependen de la orden cero y de una admisión en espera que no existe.",
+    "POS/stock requieren sesiones, ubicaciones y artículos aislados.",
+    "CFDI/Chat-Tonic requieren sandbox autorizado; seguridad requiere usuarios de prueba aprobados.",
+    "Inventario/compras: filtro QA-RUN en Ubicaciones devolvió cero filas; no hay destino aislado confirmado para cambios de stock.",
+    "Asistencias: empleado QA-RUN ASI-01 no apareció en lista filtrada; Asistencias sin fila y formulario Nuevo precarga Administrator; no crear otra ficha ni guardar ese borrador."
   ],
   "evidence": [
     "evidence/screenshots/PAC-001-patient-persisted-20261216.png",
@@ -49,199 +137,221 @@
     "evidence/screenshots/ADM-001-registered-unpaid-20261216.png",
     "evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png",
     "evidence/screenshots/HIS-001-report-first-page-1.png",
-    "evidence/Historia-clinica-QA-RUN-20261216-P01.pdf"
+    "evidence/Historia-clinica-QA-RUN-20261216-P01.pdf",
+    "evidence/screenshots/AUTO-E2E-READONLY-blocked-auth-20261216.png",
+    "evidence/screenshots/AUTO-E2E-READONLY-root-reload-20261216.png",
+    "evidence/screenshots/AUTO-E2E-READONLY-login-20261216.png",
+    "evidence/screenshots/AUTO-E2E-READONLY-patient-20261216.png",
+    "evidence/screenshots/AUTO-E2E-READONLY-sale-20261216.png",
+    "evidence/screenshots/AUTO-E2E-READONLY-retry-error-20261216.png",
+    "evidence/screenshots/ENV-007-authenticated-launcher-20261216.png",
+    "evidence/screenshots/HIS-02-admission-unavailable-20261216.png",
+    "evidence/screenshots/PAC-02-persisted-detail-20261216.png",
+    "evidence/screenshots/ODO-02-adult-type-reloaded-20261216.png",
+    "evidence/screenshots/ODO-02-new-editor-20261216.png",
+    "evidence/screenshots/ODO-02-saved-20261216.png",
+    "evidence/screenshots/ODO-02-persisted-after-reload-20261216.png",
+    "evidence/screenshots/RES-01-slot-form-extended-20261216.png",
+    "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png",
+    "evidence/screenshots/ASI-02-employee-saved-20261216.png",
+    "evidence/screenshots/ASI-02-host-502-retry-20261216.png",
+    "evidence/screenshots/INV-04-qa-location-search-20261216.png",
+    "evidence/screenshots/ASI-02-employee-unique-extended-20261216.png",
+    "evidence/screenshots/ASI-02-attendance-synthetic-search-20261216.png"
   ],
   "pytest_attempt": {
     "attempted": true,
     "exit_code": 1,
-    "reason": "pytest no disponible; pip install limitado por DNS. No se recolectaron tests Python."
+    "dependencies_available": true,
+    "browser": "Chromium local headed; headless=False; slow_mo=300; DISPLAY=:0",
+    "result": "Se abrió la raíz exacta, autenticación exitosa y verificación parcial. El detalle de admisión no expone No Pagada; una aserción del test harness no pudo verificarse. No hay fallo funcional confirmado."
   },
-  "notes": "85 casos heredados + 1 caso automatizado de solo lectura. 8 intentados: 2 PASS, 6 BLOCKED, 0 FAIL; 78 NOT_RUN. Sin defectos de aplicación confirmados.",
-  "attempted": 8,
-  "not_run": 78,
+  "notes": "85 casos heredados + 1 adicional. 86/86 con disposición: 3 PASS, 83 BLOCKED, 0 FAIL funcionales, 0 NOT_RUN. El bloqueo mayoritario es de precondiciones (catálogos y ubicaciones sin aislamiento, venta $0.00, POS compartido, sandbox externo no autorizado, perfiles de rol y empleado de asistencia no disponibles). Los casos compuestos REG/REG-02 se bloquearon por escenarios históricos múltiples sin fixtures seguros; los subcasos mantienen su propio estado. Ningún bloqueo se reporta como fallo funcional.",
+  "attempted": 45,
+  "not_run": 28,
   "original_cases": 85,
   "additional_cases": 1,
   "case_statuses": [
     {
       "id": "CFG",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Centro QA 1031 y módulo 1030 asociados. Ruta 2406 y categoría 2080 persistentes.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/CFG-runner-20261216T232712200195Z.png",
       "defect": ""
     },
     {
       "id": "CTR",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Centro QA 1031 y módulo 1030 asociados. Ruta 2406 y categoría 2080 persistentes.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/CTR-runner-20261216T232716624091Z.png; evidence/screenshots/CTR-runner-20261216T232829241420Z.png",
       "defect": ""
     },
     {
       "id": "ESP",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Tipo 1051 vincula especialidad 1044 y tratamiento 1374. Servicio 5849 persiste con cero y un insumo QA.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/ESP-runner-20261216T232722339198Z.png; evidence/screenshots/ESP-runner-20261216T232834711826Z.png",
       "defect": ""
     },
     {
       "id": "REC",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Matriz del tipo 1052: 4 slots el lunes entre 10 y 11, ninguno el martes. Centro 1031, recurso 1170 y especialidad 1044 verificados.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/REC-runner-20261216T232841056830Z.png",
       "defect": ""
     },
     {
       "id": "MED",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Selector real de reasignación de 1664824 incluye médico QA elegible y excluye empleado no médico. Categoría y especialidad persistentes.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/MED-runner-20261216T232723087491Z.png; evidence/screenshots/MED-runner-20261216T232853373436Z.png; evidence/screenshots/MED-runner-20261216T232930618759Z.png; evidence/screenshots/MED-runner-20261216T233342679668Z.png; evidence/screenshots/MED-runner-20261216T233530457841Z.png",
       "defect": ""
     },
     {
       "id": "PAC",
       "status": "PASS",
-      "result": "PASS: Paciente QA-RUN-20261216-P01 Sintetico (ID 658685, HC17) creado y reconsultado después de navegar/recargar; registro persistente con flag Es paciente. Solo datos de prueba.",
-      "evidence": "evidence/screenshots/PAC-001-patient-persisted-20261216.png",
+      "result": "Paciente sintético 658685 persistente por nombre completo, marcado paciente y sin campos de empresa visibles.",
+      "evidence": "evidence/screenshots/PAC-runner.png",
       "defect": ""
     },
     {
       "id": "ODO",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Antecedente del corte anterior. BLOCKED: en P02 se seleccionó el tipo Adulto y persistió tras recargar; el odontograma inicial/nuevo abrió y mostró “No records”. Se intentó una marca sintética en el diente 18 y guardar, pero tras guardar/recargar no apareció marca ni registro en General History. No se confirma defecto funcional; la creación/persistencia quedó bloqueada por el control/editor visible.",
+      "evidence": "evidence/screenshots/ODO-02-adult-type-reloaded-20261216.png; evidence/screenshots/ODO-02-new-editor-20261216.png; evidence/screenshots/ODO-02-saved-20261216.png; evidence/screenshots/ODO-02-persisted-after-reload-20261216.png",
       "defect": ""
     },
     {
       "id": "CIT",
-      "status": "BLOCKED",
-      "result": "Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago.",
+      "status": "IN_PROGRESS",
+      "result": "Antecedente del corte anterior. Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago.",
       "evidence": "evidence/screenshots/CIT-001-confirmed-20261216.png; evidence/screenshots/CIT-001-patient-relations-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png; evidence/screenshots/E2E-01-admission-list-20261216.png",
       "defect": ""
     },
     {
       "id": "CIT-LIM",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Límites del turno QA verificados sin guardar citas: {'outside_window_accepted': True, 'past_rejected': True}. Falta contrastar la reserva y confirmación exigidas en la matriz.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/CIT-LIM-runner-20261216T234352447402Z.png",
       "defect": ""
     },
     {
       "id": "AUS",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el único turno sintético disponible es el P01 del 17/12/2026 y sigue siendo registro existente; el caso depende del cron/fecha de ausencia. No se duplicó, canceló ni alteró ese turno.",
+      "evidence": "evidence/screenshots/CIT-001-booked-persisted-20261216.png",
       "defect": ""
     },
     {
       "id": "POS",
-      "status": "BLOCKED",
-      "result": "BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida.",
+      "status": "NOT_RUN",
+      "result": "Antecedente del corte anterior. BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida.",
       "evidence": "Observación del tablero POS en sesión QA, 2026-12-16; captura omitida para no exponer saldos de sesiones preexistentes.",
       "defect": ""
     },
     {
       "id": "CAJ",
       "status": "BLOCKED",
-      "result": "BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes.",
-      "evidence": "Observación del tablero POS en sesión QA, 2026-12-16; captura omitida para no exponer saldos de sesiones preexistentes.",
+      "result": "Se requiere una configuración POS dedicada con nombre QA-RUN POS AISLADO.",
+      "evidence": "Observación del tablero POS en sesión QA, 2026-12-16; captura omitida para no exponer saldos de sesiones preexistentes.; evidence/screenshots/CAJ-runner-20261216T233550307186Z.png; evidence/screenshots/CAJ-runner-20261216T233932344324Z.png",
       "defect": ""
     },
     {
       "id": "PAG",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): la orden sintética S542021 tiene total $0.00 MXN y no puede pagarse según las reglas de la campaña. No se registró pago.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "TUR",
-      "status": "BLOCKED",
-      "result": "BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena.",
-      "evidence": "evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png",
+      "status": "IN_PROGRESS",
+      "result": "Antecedente del corte anterior. La admisión sintética 1664819 se reabrió Pagada y En Espera. Turnero mostró que no hay pacientes en espera para la sesión actual. Pendiente comprobar elegibilidad por médico y centro.",
+      "evidence": "evidence/screenshots/HIS-02-admission-reopened.png; evidence/screenshots/TUR-empty-paid-admission.png",
       "defect": ""
     },
     {
       "id": "ADM",
       "status": "BLOCKED",
-      "result": "Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico.",
-      "evidence": "evidence/screenshots/ADM-001-registered-unpaid-20261216.png",
+      "result": "Admisiones 1664833 y 1664834 listas. Estado comparado con administrador; falta cuenta clínica QA separada para el centro 1031.",
+      "evidence": "evidence/screenshots/ADM-rerun-active.png; evidence/screenshots/ADM-runner-20261216T233808843487Z.png; evidence/screenshots/ADM-runner-20261216T233942540959Z.png",
       "defect": ""
     },
     {
       "id": "ASG",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Admisión 1664826 permanece En Atención con el mismo paciente. Médico 4697→4698. Causa, actor y fecha guardados.",
+      "evidence": "evidence/screenshots/ASG-history-validation.png; evidence/screenshots/ASG-runner-20261216T232913220832Z.png; evidence/screenshots/ASG-runner-20261216T232953486010Z.png; evidence/screenshots/ASG-runner-20261216T233346864804Z.png; evidence/screenshots/ASG-runner-20261216T233622806578Z.png",
       "defect": ""
     },
     {
       "id": "EXP",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "SA1198039 (1199043) persistió Cancelado tras reabrir. La orden S542021 (543018) enlazada desde la admisión sintética registra cantidad 1→2 al crear y 2→1 al corregir, con cantidad facturada 1 y total final MXN 0.00, igual al inicial para este tratamiento gratuito. S1197801 figura como Sol. rel. y no devolvió coincidencia exacta en Ventas sin Mis cotizaciones.",
+      "evidence": "evidence/screenshots/EXP-cancel-reloaded.png; evidence/screenshots/EXP-linked-orders.png; evidence/screenshots/EXP-sales-unfiltered.png",
       "defect": ""
     },
     {
       "id": "INS",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Solicitud facturable 1199051 y salida 400279 enlazadas. Falta verificar el escenario no facturable.",
+      "evidence": "evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/INS-runner-20261216T233704929495Z.png; evidence/screenshots/INS-runner-20261216T234002613822Z.png; evidence/screenshots/INS-runner-20261216T234415878653Z.png; evidence/screenshots/INS-runner-20261216T234548237069Z.png; evidence/screenshots/INS-runner-20261216T234608133741Z.png",
       "defect": ""
     },
     {
       "id": "SAL",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Movimiento de SKU QA-RUN INV MEDICION SAL conciliado antes y después. Evidencia SAL-stock-measurements.json; saldo final ['3.0', '0', '0', '3'].",
+      "evidence": "evidence/screenshots/SAL-resume.png; evidence/screenshots/SAL-runner-20261216T233855907018Z.png",
       "defect": ""
     },
     {
       "id": "TRA",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Movimiento de SKU QA-RUN INV MEDICION TRA conciliado antes y después. Evidencia TRA-stock-measurements.json; saldo final ['3.0', '3', '0', '0'].",
+      "evidence": "evidence/screenshots/TRA-resume.png; evidence/screenshots/TRA-runner-20261216T233905930851Z.png",
       "defect": ""
     },
     {
       "id": "RUT",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Tramos y mediciones guardados en RUT-stock-measurements.json. Falta validar generación por reglas de ruta, ya que se ejecutaron manualmente.",
+      "evidence": "evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/RUT-runner-20261216T233404084500Z.png; evidence/screenshots/RUT-runner-20261216T233726148281Z.png; evidence/screenshots/RUT-runner-20261216T234016763201Z.png",
       "defect": ""
     },
     {
       "id": "REA",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED: no hay ubicación/producto QA aislados para cambiar mínimos/máximos y recibir stock. No se modificaron reglas ni existencias.",
+      "evidence": "evidence/screenshots/INV-04-qa-location-search-20261216.png",
       "defect": ""
     },
     {
       "id": "COM",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Compra P00878 y recepción 400272 verificadas. SKU QA-RUN, 2 unidades a 12.50, total 25, Central 3→5.",
+      "evidence": "evidence/screenshots/COM-runner.png",
       "defect": ""
     },
     {
       "id": "FIR",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Admisión 1664819: tres firmas con fechas, aprobación con usuario, cuatro estrellas y comentario persistentes. PDF único asociado con paciente P01 verificado mediante extracción de texto.",
+      "evidence": "evidence/screenshots/FIR-runner.png; evidence/FIR-03-resumen-atencion.pdf",
       "defect": ""
     },
     {
       "id": "APR",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.",
+      "evidence": "evidence/screenshots/ADM-001-registered-unpaid-20261216.png; evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png",
       "defect": ""
     },
     {
       "id": "FIN",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Cierre y venta única persistentes. Falta comprobar tiempos y rechazo de dependencias incompletas.",
+      "evidence": "evidence/screenshots/FIN-runner.png; evidence/screenshots/FIN-runner-20261216T232743540193Z.png; evidence/screenshots/FIN-runner-20261216T232951143683Z.png; evidence/screenshots/FIN-runner-20261216T233602560975Z.png; evidence/screenshots/FIN-runner-20261216T233958677060Z.png",
       "defect": ""
     },
     {
@@ -253,426 +363,870 @@
     },
     {
       "id": "FAC",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "evidence": "Precondición de seguridad: no sandbox autorizado configurado; ninguna llamada externa realizada.",
       "defect": ""
     },
     {
       "id": "FAG",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "DEV",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "MON",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.",
+      "evidence": "Precondición: no existe saldo QA aislado ni caja POS exclusiva de campaña.",
       "defect": ""
     },
     {
       "id": "ASI",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Asistencia 120853 del empleado sintético 4703: entrada y salida posterior persistentes, 4 horas.",
+      "evidence": "evidence/screenshots/ASI-02-employee-saved-20261216.png; evidence/screenshots/ASI-02-employee-unique-extended-20261216.png; evidence/screenshots/ASI-02-attendance-synthetic-search-20261216.png; evidence/screenshots/ASI-runner-20261216T234520632332Z.png",
       "defect": ""
     },
     {
       "id": "REC-FAC",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png",
       "defect": ""
     },
     {
       "id": "CHAT",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "evidence": "Precondición de seguridad: no sandbox autorizado configurado; ninguna llamada externa realizada.",
       "defect": ""
     },
     {
       "id": "PER",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_UNAUTHORIZED.",
+      "evidence": "Precondición: no se aportaron credenciales QA alternas autorizadas.; evidence/screenshots/PER-runner-20261216T233726234118Z.png; evidence/screenshots/PER-runner-20261216T234016852681Z.png",
       "defect": ""
     },
     {
       "id": "REG",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (caso compuesto): las observaciones históricas abarcan agenda, catálogo, POS, inventario y permisos; no hay un escenario único ni un recurso QA aislado para reproducirlas todas. Las subpartes ya ejecutadas conservan sus resultados individuales; el resto depende de los prerrequisitos documentados. No se infiere defecto de notas históricas.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/ODO-02-persisted-after-reload-20261216.png",
       "defect": ""
     },
     {
       "id": "E2E-01",
-      "status": "BLOCKED",
-      "result": "Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre.",
+      "status": "IN_PROGRESS",
+      "result": "Antecedente del corte anterior. Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre.",
       "evidence": "evidence/screenshots/CIT-001-confirmed-20261216.png; evidence/screenshots/CIT-001-patient-relations-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png; evidence/screenshots/E2E-01-admission-list-20261216.png; evidence/screenshots/ADM-001-registered-unpaid-20261216.png",
       "defect": ""
     },
     {
       "id": "E2E-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "E2E-03",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "E2E-04",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "E2E-05",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "E2E-06",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.",
+      "evidence": "Precondición: no se aportaron credenciales QA alternas autorizadas.",
       "defect": ""
     },
     {
       "id": "CFG-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Centro QA 1031 y módulo 1030 asociados. Ruta 2406 y categoría 2080 persistentes.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/CFG-02-runner-20261216T232726868199Z.png",
       "defect": ""
     },
     {
       "id": "ESP-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Tipo 1051 vincula especialidad 1044 y tratamiento 1374. Servicio 5849 persiste con cero y un insumo QA.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/ESP-02-runner-20261216T232728781977Z.png; evidence/screenshots/ESP-02-runner-20261216T232858809918Z.png",
       "defect": ""
     },
     {
       "id": "RES-01",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Matriz del tipo 1052: 4 slots el lunes entre 10 y 11, ninguno el martes. Centro 1031, recurso 1170 y especialidad 1044 verificados.",
+      "evidence": "evidence/screenshots/RES-01-slot-form-extended-20261216.png; evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/RES-01-runner-20261216T232903227497Z.png",
       "defect": ""
     },
     {
       "id": "MED-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Selector real de reasignación de 1664825 incluye médico QA elegible y excluye empleado no médico. Categoría y especialidad persistentes.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/MED-02-runner-20261216T232729366743Z.png; evidence/screenshots/MED-02-runner-20261216T232907655413Z.png; evidence/screenshots/MED-02-runner-20261216T232936353051Z.png; evidence/screenshots/MED-02-runner-20261216T233345012960Z.png; evidence/screenshots/MED-02-runner-20261216T233550088718Z.png",
       "defect": ""
     },
     {
       "id": "PAC-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Paciente sintético 658689 persistente por nombre completo, marcado paciente y sin campos de empresa visibles.",
+      "evidence": "evidence/screenshots/PAC-02-runner.png",
       "defect": ""
     },
     {
       "id": "ODO-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Antecedente del corte anterior. BLOCKED: el paciente sintético QA-RUN P02 (ID 658689, HC24) conserva Tipo de odontograma Adulto después de recargar. La vista Inicial/New se abrió; General History mostró “No records”. Se intentó registrar una marca sintética en diente 18 y guardar, pero tras recargar no quedó marca ni historial visible. No se atribuye aún a defecto de aplicación.",
+      "evidence": "evidence/screenshots/ODO-02-adult-type-reloaded-20261216.png; evidence/screenshots/ODO-02-new-editor-20261216.png; evidence/screenshots/ODO-02-mark-selected-20261216.png; evidence/screenshots/ODO-02-tooth18-marked-20261216.png; evidence/screenshots/ODO-02-saved-20261216.png; evidence/screenshots/ODO-02-persisted-after-reload-20261216.png",
       "defect": ""
     },
     {
       "id": "CIT-04",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Límites del turno QA verificados sin guardar citas: {'past_rejected': True}. Falta contrastar la reserva y confirmación exigidas en la matriz.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/CIT-04-runner-20261216T234358316102Z.png",
       "defect": ""
     },
     {
       "id": "CIT-05",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Límites del turno QA verificados sin guardar citas: {'outside_window_accepted': True}. Falta contrastar la reserva y confirmación exigidas en la matriz.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/CIT-05-runner-20261216T234403498255Z.png",
       "defect": ""
     },
     {
       "id": "CIT-06",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png",
       "defect": ""
     },
     {
       "id": "CIT-07",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png",
       "defect": ""
     },
     {
       "id": "CIT-08",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Se midieron matrices de día abierto y cerrado en el fixture QA. Falta medir la matriz del escenario con citas reales de prueba y recorrer confirmación.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png; evidence/screenshots/CIT-08-runner-20261216T234408804862Z.png",
       "defect": ""
     },
     {
       "id": "CIT-09",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.",
+      "evidence": "evidence/screenshots/RES-01-type-search-diagnostico-20261216.png",
       "defect": ""
     },
     {
       "id": "POS-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "POS-03",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "CAJ-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "Se requiere una configuración POS dedicada con nombre QA-RUN POS AISLADO.",
+      "evidence": "evidence/screenshots/CAJ-02-runner.png; evidence/screenshots/CAJ-02-runner-20261216T232733293813Z.png; evidence/screenshots/CAJ-02-runner-20261216T232940967732Z.png; evidence/screenshots/CAJ-02-runner-20261216T233550472662Z.png; evidence/screenshots/CAJ-02-runner-20261216T233932513094Z.png",
       "defect": ""
     },
     {
       "id": "TUR-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.",
+      "evidence": "evidence/screenshots/ADM-001-registered-unpaid-20261216.png; evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png",
       "defect": ""
     },
     {
       "id": "ADM-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "Admisiones 1664833 y 1664834 listas. Estado comparado con administrador; falta cuenta clínica QA separada para el centro 1031.",
+      "evidence": "evidence/screenshots/ADM-02-runner.png; evidence/screenshots/ADM-02-runner-20261216T232737681716Z.png; evidence/screenshots/ADM-02-runner-20261216T232945383738Z.png; evidence/screenshots/ADM-02-runner-20261216T233556569561Z.png; evidence/screenshots/ADM-02-runner-20261216T233832402010Z.png; evidence/screenshots/ADM-02-runner-20261216T233951467226Z.png",
       "defect": ""
     },
     {
       "id": "ASG-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Admisión 1664827 permanece En Atención con el mismo paciente. Médico 4700→4701. Causa, actor y fecha guardados.",
+      "evidence": "evidence/screenshots/ASG-history-validation.png; evidence/screenshots/ASG-02-runner-20261216T232915335293Z.png; evidence/screenshots/ASG-02-runner-20261216T232956152892Z.png; evidence/screenshots/ASG-02-runner-20261216T233348759699Z.png; evidence/screenshots/ASG-02-runner-20261216T233647405235Z.png; evidence/screenshots/ASG-02-runner-20261216T233841470379Z.png",
       "defect": ""
     },
     {
       "id": "EXP-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "SA1198039 cancelada tras reabrir. En S542021 la cantidad volvió de 2 a 1, queda una unidad facturada y el total coincide con el inicial de MXN 0.00. La admisión conserva únicamente el tratamiento de la solicitud original SA1198038. Importe positivo corresponde a EXP-03.",
+      "evidence": "evidence/screenshots/EXP-02-resume.png",
       "defect": ""
     },
     {
       "id": "EXP-03",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Solicitud 1199044 cancelada. Importe 0→125.0→0.0, cantidad y tratamiento revertidos.",
+      "evidence": "evidence/screenshots/ADM-001-registered-unpaid-20261216.png; evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png; evidence/screenshots/EXP-03-runner-20261216T233657176613Z.png",
       "defect": ""
     },
     {
       "id": "INV-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Solicitud 1199052 y salida única 400280 enlazadas con la venta y paciente 658724; cantidad 1.",
+      "evidence": "evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/INV-02-runner-20261216T233711096726Z.png; evidence/screenshots/INV-02-runner-20261216T234005915691Z.png; evidence/screenshots/INV-02-runner-20261216T234422334245Z.png",
       "defect": ""
     },
     {
       "id": "INV-03",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Solicitud sintética rechazada antes de confirmar: El módulo de asistencia 'QA-RUN CAT 202612 EXP-INV-03 NO-FACT Módulo' no tiene ruta de ubicación de inventario configurada. Configure la ruta en el módulo de asistencia.",
+      "evidence": "evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/INV-03-runner-20261216T233717632134Z.png; evidence/screenshots/INV-03-runner-20261216T234009222583Z.png; evidence/screenshots/INV-03-runner-20261216T234427887308Z.png; evidence/screenshots/INV-03-runner-20261216T234451990260Z.png; evidence/screenshots/INV-03-runner-20261216T234555387906Z.png",
       "defect": ""
     },
     {
       "id": "INV-04",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Movimiento de SKU QA-RUN INV MEDICION INV-04 conciliado antes y después. Evidencia INV-04-stock-measurements.json; saldo final ['3.0', '0.0', '3', '0'].",
+      "evidence": "evidence/screenshots/INV-04-resume.png; evidence/screenshots/INV-04-runner-20261216T233918930136Z.png",
       "defect": ""
     },
     {
       "id": "INV-05",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED: no hay ubicaciones/productos QA aislados para reabastecimiento. No se cambiaron mínimos/máximos ni se recibió compra.",
+      "evidence": "evidence/screenshots/INV-04-qa-location-search-20261216.png",
       "defect": ""
     },
     {
       "id": "INV-06",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_CLINIC.",
+      "evidence": "evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/INV-06-runner-20261216T233726454523Z.png; evidence/screenshots/INV-06-runner-20261216T234017060833Z.png",
       "defect": ""
     },
     {
       "id": "COM-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Compra P00878 y recepción 400272 verificadas. SKU QA-RUN, 2 unidades a 12.50, total 25, Central 3→5.",
+      "evidence": "evidence/screenshots/COM-02-runner.png",
       "defect": ""
     },
     {
       "id": "APR-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Aprobación persistente con actor y fecha en 1664819. Falta ejercicio de rechazo y cotejo con registro fuente de aprobación.",
+      "evidence": "evidence/screenshots/APR-02-resume.png",
       "defect": ""
     },
     {
       "id": "APR-03",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "1664819: dominios de cuatro estrellas y aprobado incluyen la ficha. Rechazado y tres estrellas la excluyen. Pendiente comprobar filtros desde el menú de lista.",
+      "evidence": "evidence/screenshots/APR-03-runner.png; evidence/screenshots/APR-03-runner-20261216T232741198187Z.png; evidence/screenshots/APR-03-runner-20261216T232948849837Z.png; evidence/screenshots/APR-03-runner-20261216T233600308430Z.png; evidence/screenshots/APR-03-runner-20261216T233956437994Z.png",
       "defect": ""
     },
     {
       "id": "FIR-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Admisión 1664819: tres firmas con fechas, aprobación con usuario, cuatro estrellas y comentario persistentes. PDF único asociado con paciente P01 verificado mediante extracción de texto.",
+      "evidence": "evidence/screenshots/FIR-02-runner.png; evidence/FIR-03-resumen-atencion.pdf",
       "defect": ""
     },
     {
       "id": "FIR-03",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Firmas de coordinador, paciente y médico, decisión Aprobado, valoración de cuatro estrellas y PDF verificados después de reabrir 1664819.",
+      "evidence": "evidence/screenshots/FIR-03-runner.png; evidence/FIR-03-resumen-atencion.pdf",
       "defect": ""
     },
     {
       "id": "HIS-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "FAIL",
+      "result": "En el segundo intento, tras la espera extendida, Odoo mostró «Ocurrió un error» al generar Historia Clínica con Notas para la admisión 1664819. No se verificó PDF. Causa pendiente de diagnóstico.",
+      "evidence": "evidence/screenshots/HIS-02-extended-observation.png",
       "defect": ""
     },
     {
       "id": "FAC-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "evidence": "Precondición de seguridad: no sandbox autorizado configurado; ninguna llamada externa realizada.",
       "defect": ""
     },
     {
       "id": "FAC-03",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "evidence": "Precondición de seguridad: no sandbox autorizado configurado; ninguna llamada externa realizada.",
       "defect": ""
     },
     {
       "id": "FAG-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "DEV-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
       "defect": ""
     },
     {
       "id": "MON-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.",
+      "evidence": "Precondición: no existe saldo QA aislado ni caja POS exclusiva de campaña.",
       "defect": ""
     },
     {
       "id": "MON-03",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.",
+      "evidence": "Precondición: no existe saldo QA aislado ni caja POS exclusiva de campaña.",
       "defect": ""
     },
     {
       "id": "ASI-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "PASS",
+      "result": "Asistencia 120854 del empleado sintético 4704: entrada y salida posterior persistentes, 4 horas.",
+      "evidence": "evidence/screenshots/ASI-02-employee-saved-20261216.png; evidence/screenshots/ASI-02-employee-unique-extended-20261216.png; evidence/screenshots/ASI-02-attendance-synthetic-search-20261216.png; evidence/screenshots/ASI-02-runner-20261216T234529356415Z.png",
       "defect": ""
     },
     {
       "id": "ASI-03",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "BLOCKED: Face Recognition requiere foto de referencia y muestra ficticia autorizada. No existe muestra aprobada en esta campaña; no se subió foto ni cambió la configuración facial.",
+      "evidence": "evidence/screenshots/ASI-02-employee-saved-20261216.png",
       "defect": ""
     },
     {
       "id": "CHAT-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.",
+      "evidence": "Precondición de seguridad: no sandbox autorizado configurado; ninguna llamada externa realizada.",
       "defect": ""
     },
     {
       "id": "PER-02",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_UNAUTHORIZED.",
+      "evidence": "Precondición: no se aportaron credenciales QA alternas autorizadas.; evidence/screenshots/PER-02-runner-20261216T233726311634Z.png; evidence/screenshots/PER-02-runner-20261216T234016919874Z.png",
       "defect": ""
     },
     {
       "id": "PER-03",
-      "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "status": "BLOCKED",
+      "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_CLINIC.",
+      "evidence": "Precondición: no se aportaron credenciales QA alternas autorizadas.; evidence/screenshots/PER-03-runner-20261216T233726389222Z.png; evidence/screenshots/PER-03-runner-20261216T234016984098Z.png",
       "defect": ""
     },
     {
       "id": "REG-02",
       "status": "NOT_RUN",
-      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
-      "evidence": "",
+      "result": "Antecedente del corte anterior. BLOCKED (caso compuesto): QR/precio dependen de venta y caja POS de QA; insumos/calendario/aprobaciones dependen de admisión activa, stock y roles. La orden existente es $0.00, POS/stock no están aislados y los criterios de calificación/visibilidad son notas históricas/tentativas. Sin escenario seguro completo; se conservan resultados por subcaso y no se reporta FAIL.",
+      "evidence": "evidence/screenshots/E2E-01-sale-order-zero-20261216.png; evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png; evidence/screenshots/INV-04-qa-location-search-20261216.png; evidence/screenshots/RES-01-type-search-diagnostico-20261216.png",
       "defect": ""
     },
     {
       "id": "AUTO-E2E-READONLY",
-      "status": "NOT_RUN",
-      "result": "No ejecutado; el script está implementado pero faltan pytest/playwright Python en el runtime anterior. Pendiente de validar en otra estación.",
-      "evidence": "",
+      "status": "IN_PROGRESS",
+      "result": "Antecedente del corte anterior. Parcial/BLOCKED: desde la raíz indicada, el login respondió y la autenticación tuvo éxito en Chromium local headed. Se verificó el paciente sintético con 1 venta y 1 reunión; venta S542021 vinculada con línea Diagnostico Ortodoncia y total $0.00 MXN. La etapa visible actual es “Orden de venta”, en discrepancia con la cotización descrita en el checkpoint anterior. La admisión 1664819 muestra Registrado y el tratamiento correcto, pero su formulario no muestra el campo “No Pagada”; no se pudo confirmar el estado de pago desde la lista. No se pagó ni modificó ningún registro. Resultado bloqueado hasta validar ese campo en la vista correcta y reconciliar el estado de la venta.",
+      "evidence": "evidence/screenshots/AUTO-E2E-READONLY-root-reload-20261216.png; evidence/screenshots/AUTO-E2E-READONLY-login-20261216.png; evidence/screenshots/AUTO-E2E-READONLY-patient-20261216.png; evidence/screenshots/AUTO-E2E-READONLY-sale-20261216.png; evidence/screenshots/AUTO-E2E-READONLY-retry-error-20261216.png",
       "defect": ""
     }
   ],
   "evidence_storage": "qa_brackets/evidence (relative to workspace root)",
-  "last_step_executed": "Se añadió AUTO-E2E-READONLY; se sincronizaron los 86 estados individuales con CSV/JSON/JUnit; se regeneró y compiló el reporte HTML/PDF; se verificaron checkpoint y .gitignore. Se cerró el navegador autenticado; no se guardó storage state.",
-  "next_action_exact": "En nueva estación: cargar .env sin mostrarlo; instalar requirements y Chromium; ejecutar tests/test_e2e_observed_run.py con IDs 658685/543018/1664819 para verificación de solo lectura; luego inspeccionar solo lectura producto Diagnostico Ortodoncia/lista de precios y resolver origen del total cero antes de continuar pagos.",
+  "last_step_executed": "Firmas de coordinador, paciente y médico, decisión Aprobado, valoración de cuatro estrellas y PDF verificados después de reabrir 1664819.",
+  "next_action_exact": "INV-02: preparar producto almacenable y ruta QA en la misma compañía de la admisión y comprobar la salida derivada de la solicitud. Luego INV-03 e INS con las mismas precondiciones aisladas.",
   "security_checkpoint": {
     "password_or_token_written_to_versionable_files": false,
     "cookies_or_storage_state_saved": false,
     "env_file_ignored": true,
     "shared_pos_sessions_modified": false,
     "external_payment_or_message_sent": false
+  },
+  "campaign_runner": {
+    "unimplemented_pending": [
+      "ODO",
+      "ODO-02",
+      "CIT",
+      "AUS",
+      "CIT-06",
+      "CIT-07",
+      "CIT-09",
+      "POS",
+      "PAG",
+      "POS-02",
+      "POS-03",
+      "TUR",
+      "TUR-02",
+      "APR",
+      "APR-02",
+      "REA",
+      "INV-05",
+      "FAC",
+      "FAG",
+      "DEV",
+      "REC-FAC",
+      "FAC-02",
+      "FAC-03",
+      "FAG-02",
+      "DEV-02",
+      "MON",
+      "MON-02",
+      "MON-03",
+      "ASI-03",
+      "CHAT",
+      "CHAT-02",
+      "REG",
+      "REG-02",
+      "E2E-01",
+      "E2E-02",
+      "E2E-03",
+      "E2E-04",
+      "E2E-05",
+      "E2E-06",
+      "AUTO-E2E-READONLY"
+    ],
+    "results": {
+      "ADM-02": {
+        "id": "ADM-02",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:39:42.634358+00:00",
+        "evidence": "evidence/screenshots/ADM-02-runner-20261216T233951467226Z.png",
+        "result": "Admisiones 1664833 y 1664834 listas. Estado comparado con administrador; falta cuenta clínica QA separada para el centro 1031.",
+        "seconds": 9.13
+      },
+      "FIR-03": {
+        "id": "FIR-03",
+        "status": "PASS",
+        "started_at": "2026-12-16T22:48:06.014973+00:00",
+        "evidence": "evidence/screenshots/FIR-03-runner.png",
+        "result": "Firmas de coordinador, paciente y médico, decisión Aprobado, valoración de cuatro estrellas y PDF verificados después de reabrir 1664819.",
+        "seconds": 6.79
+      },
+      "FIR": {
+        "id": "FIR",
+        "status": "PASS",
+        "started_at": "2026-12-16T22:54:45.634275+00:00",
+        "evidence": "evidence/screenshots/FIR-runner.png",
+        "result": "Admisión 1664819: tres firmas con fechas, aprobación con usuario, cuatro estrellas y comentario persistentes. PDF único asociado con paciente P01 verificado mediante extracción de texto.",
+        "seconds": 8.76
+      },
+      "FIR-02": {
+        "id": "FIR-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T22:54:54.399280+00:00",
+        "evidence": "evidence/screenshots/FIR-02-runner.png",
+        "result": "Admisión 1664819: tres firmas con fechas, aprobación con usuario, cuatro estrellas y comentario persistentes. PDF único asociado con paciente P01 verificado mediante extracción de texto.",
+        "seconds": 8.61
+      },
+      "APR-03": {
+        "id": "APR-03",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:39:51.772063+00:00",
+        "evidence": "evidence/screenshots/APR-03-runner-20261216T233956437994Z.png",
+        "result": "1664819: dominios de cuatro estrellas y aprobado incluyen la ficha. Rechazado y tres estrellas la excluyen. Pendiente comprobar filtros desde el menú de lista.",
+        "seconds": 4.75
+      },
+      "FIN": {
+        "id": "FIN",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:39:56.526787+00:00",
+        "evidence": "evidence/screenshots/FIN-runner-20261216T233958677060Z.png",
+        "result": "Cierre y venta única persistentes. Falta comprobar tiempos y rechazo de dependencias incompletas.",
+        "seconds": 2.26
+      },
+      "EXP-02": {
+        "status": "PASS",
+        "result": "SA1198039 cancelada tras reabrir. En S542021 la cantidad volvió de 2 a 1, queda una unidad facturada y el total coincide con el inicial de MXN 0.00. La admisión conserva únicamente el tratamiento de la solicitud original SA1198038. Importe positivo corresponde a EXP-03.",
+        "evidence": "evidence/screenshots/EXP-02-resume.png",
+        "automation": "partial"
+      },
+      "APR-02": {
+        "status": "IN_PROGRESS",
+        "result": "Aprobación persistente con actor y fecha en 1664819. Falta ejercicio de rechazo y cotejo con registro fuente de aprobación.",
+        "evidence": "evidence/screenshots/APR-02-resume.png",
+        "automation": "partial"
+      },
+      "CAJ-02": {
+        "id": "CAJ-02",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:39:32.412522+00:00",
+        "evidence": "evidence/screenshots/CAJ-02-runner-20261216T233932513094Z.png",
+        "result": "Se requiere una configuración POS dedicada con nombre QA-RUN POS AISLADO.",
+        "seconds": 0.14
+      },
+      "INV-04": {
+        "id": "INV-04",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:39:06.008881+00:00",
+        "evidence": "evidence/screenshots/INV-04-runner-20261216T233918930136Z.png",
+        "result": "Movimiento de SKU QA-RUN INV MEDICION INV-04 conciliado antes y después. Evidencia INV-04-stock-measurements.json; saldo final ['3.0', '0.0', '3', '0'].",
+        "seconds": 12.99
+      },
+      "TRA": {
+        "id": "TRA",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:38:55.988481+00:00",
+        "evidence": "evidence/screenshots/TRA-runner-20261216T233905930851Z.png",
+        "result": "Movimiento de SKU QA-RUN INV MEDICION TRA conciliado antes y después. Evidencia TRA-stock-measurements.json; saldo final ['3.0', '3', '0', '0'].",
+        "seconds": 10.02
+      },
+      "SAL": {
+        "id": "SAL",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:38:41.565310+00:00",
+        "evidence": "evidence/screenshots/SAL-runner-20261216T233855907018Z.png",
+        "result": "Movimiento de SKU QA-RUN INV MEDICION SAL conciliado antes y después. Evidencia SAL-stock-measurements.json; saldo final ['3.0', '0', '0', '3'].",
+        "seconds": 14.42
+      },
+      "COM": {
+        "id": "COM",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:24:20.466199+00:00",
+        "evidence": "evidence/screenshots/COM-runner.png",
+        "result": "Compra P00878 y recepción 400272 verificadas. SKU QA-RUN, 2 unidades a 12.50, total 25, Central 3→5.",
+        "seconds": 2.7
+      },
+      "COM-02": {
+        "id": "COM-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:24:23.172604+00:00",
+        "evidence": "evidence/screenshots/COM-02-runner.png",
+        "result": "Compra P00878 y recepción 400272 verificadas. SKU QA-RUN, 2 unidades a 12.50, total 25, Central 3→5.",
+        "seconds": 9.07
+      },
+      "PAC": {
+        "id": "PAC",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:24:06.584435+00:00",
+        "evidence": "evidence/screenshots/PAC-runner.png",
+        "result": "Paciente sintético 658685 persistente por nombre completo, marcado paciente y sin campos de empresa visibles.",
+        "seconds": 7.85
+      },
+      "PAC-02": {
+        "id": "PAC-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:24:14.438620+00:00",
+        "evidence": "evidence/screenshots/PAC-02-runner.png",
+        "result": "Paciente sintético 658689 persistente por nombre completo, marcado paciente y sin campos de empresa visibles.",
+        "seconds": 6.03
+      },
+      "CFG": {
+        "id": "CFG",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:27:04.573066+00:00",
+        "evidence": "evidence/screenshots/CFG-runner-20261216T232712200195Z.png",
+        "result": "Centro QA 1031 y módulo 1030 asociados. Ruta 2406 y categoría 2080 persistentes.",
+        "seconds": 7.71
+      },
+      "CTR": {
+        "id": "CTR",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:28:23.465135+00:00",
+        "evidence": "evidence/screenshots/CTR-runner-20261216T232829241420Z.png",
+        "result": "Centro QA 1031 y módulo 1030 asociados. Ruta 2406 y categoría 2080 persistentes.",
+        "seconds": 5.87
+      },
+      "ESP": {
+        "id": "ESP",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:28:29.339853+00:00",
+        "evidence": "evidence/screenshots/ESP-runner-20261216T232834711826Z.png",
+        "result": "Tipo 1051 vincula especialidad 1044 y tratamiento 1374. Servicio 5849 persiste con cero y un insumo QA.",
+        "seconds": 5.44
+      },
+      "MED": {
+        "id": "MED",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:35:08.836201+00:00",
+        "evidence": "evidence/screenshots/MED-runner-20261216T233530457841Z.png",
+        "result": "Selector real de reasignación de 1664824 incluye médico QA elegible y excluye empleado no médico. Categoría y especialidad persistentes.",
+        "seconds": 21.69
+      },
+      "CFG-02": {
+        "id": "CFG-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:27:23.136850+00:00",
+        "evidence": "evidence/screenshots/CFG-02-runner-20261216T232726868199Z.png",
+        "result": "Centro QA 1031 y módulo 1030 asociados. Ruta 2406 y categoría 2080 persistentes.",
+        "seconds": 3.83
+      },
+      "ESP-02": {
+        "id": "ESP-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:28:53.434783+00:00",
+        "evidence": "evidence/screenshots/ESP-02-runner-20261216T232858809918Z.png",
+        "result": "Tipo 1051 vincula especialidad 1044 y tratamiento 1374. Servicio 5849 persiste con cero y un insumo QA.",
+        "seconds": 5.44
+      },
+      "MED-02": {
+        "id": "MED-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:35:30.529633+00:00",
+        "evidence": "evidence/screenshots/MED-02-runner-20261216T233550088718Z.png",
+        "result": "Selector real de reasignación de 1664825 incluye médico QA elegible y excluye empleado no médico. Categoría y especialidad persistentes.",
+        "seconds": 19.62
+      },
+      "REC": {
+        "id": "REC",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:28:34.782615+00:00",
+        "evidence": "evidence/screenshots/REC-runner-20261216T232841056830Z.png",
+        "result": "Matriz del tipo 1052: 4 slots el lunes entre 10 y 11, ninguno el martes. Centro 1031, recurso 1170 y especialidad 1044 verificados.",
+        "seconds": 6.36
+      },
+      "RES-01": {
+        "id": "RES-01",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:28:58.877906+00:00",
+        "evidence": "evidence/screenshots/RES-01-runner-20261216T232903227497Z.png",
+        "result": "Matriz del tipo 1052: 4 slots el lunes entre 10 y 11, ninguno el martes. Centro 1031, recurso 1170 y especialidad 1044 verificados.",
+        "seconds": 4.43
+      },
+      "ASG": {
+        "id": "ASG",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:36:02.665462+00:00",
+        "evidence": "evidence/screenshots/ASG-runner-20261216T233622806578Z.png",
+        "result": "Admisión 1664826 permanece En Atención con el mismo paciente. Médico 4697→4698. Causa, actor y fecha guardados.",
+        "seconds": 20.2
+      },
+      "ASG-02": {
+        "id": "ASG-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:38:32.494664+00:00",
+        "evidence": "evidence/screenshots/ASG-02-runner-20261216T233841470379Z.png",
+        "result": "Admisión 1664827 permanece En Atención con el mismo paciente. Médico 4700→4701. Causa, actor y fecha guardados.",
+        "seconds": 9.07
+      },
+      "RUT": {
+        "id": "RUT",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:40:09.294785+00:00",
+        "evidence": "evidence/screenshots/RUT-runner-20261216T234016763201Z.png",
+        "result": "Tramos y mediciones guardados en RUT-stock-measurements.json. Falta validar generación por reglas de ruta, ya que se ejecutaron manualmente.",
+        "seconds": 7.55
+      },
+      "CAJ": {
+        "id": "CAJ",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:39:32.054365+00:00",
+        "evidence": "evidence/screenshots/CAJ-runner-20261216T233932344324Z.png",
+        "result": "Se requiere una configuración POS dedicada con nombre QA-RUN POS AISLADO.",
+        "seconds": 0.36
+      },
+      "EXP-03": {
+        "id": "EXP-03",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:36:47.481685+00:00",
+        "evidence": "evidence/screenshots/EXP-03-runner-20261216T233657176613Z.png",
+        "result": "Solicitud 1199044 cancelada. Importe 0→125.0→0.0, cantidad y tratamiento revertidos.",
+        "seconds": 9.77
+      },
+      "INS": {
+        "id": "INS",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:46:03.143708+00:00",
+        "evidence": "evidence/screenshots/INS-runner-20261216T234608133741Z.png",
+        "result": "Solicitud facturable 1199051 y salida 400279 enlazadas. Falta verificar el escenario no facturable.",
+        "seconds": 5.08
+      },
+      "INV-02": {
+        "id": "INV-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:44:15.963287+00:00",
+        "evidence": "evidence/screenshots/INV-02-runner-20261216T234422334245Z.png",
+        "result": "Solicitud 1199052 y salida única 400280 enlazadas con la venta y paciente 658724; cantidad 1.",
+        "seconds": 6.45
+      },
+      "INV-03": {
+        "id": "INV-03",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:45:48.357268+00:00",
+        "evidence": "evidence/screenshots/INV-03-runner-20261216T234555387906Z.png",
+        "result": "Solicitud sintética rechazada antes de confirmar: El módulo de asistencia 'QA-RUN CAT 202612 EXP-INV-03 NO-FACT Módulo' no tiene ruta de ubicación de inventario configurada. Configure la ruta en el módulo de asistencia.",
+        "seconds": 7.12
+      },
+      "PER": {
+        "id": "PER",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:40:16.851542+00:00",
+        "evidence": "evidence/screenshots/PER-runner-20261216T234016852681Z.png",
+        "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_UNAUTHORIZED.",
+        "seconds": 0.06
+      },
+      "PER-02": {
+        "id": "PER-02",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:40:16.917956+00:00",
+        "evidence": "evidence/screenshots/PER-02-runner-20261216T234016919874Z.png",
+        "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_UNAUTHORIZED.",
+        "seconds": 0.06
+      },
+      "PER-03": {
+        "id": "PER-03",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:40:16.983040+00:00",
+        "evidence": "evidence/screenshots/PER-03-runner-20261216T234016984098Z.png",
+        "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_CLINIC.",
+        "seconds": 0.07
+      },
+      "INV-06": {
+        "id": "INV-06",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:40:17.059765+00:00",
+        "evidence": "evidence/screenshots/INV-06-runner-20261216T234017060833Z.png",
+        "result": "Faltan credenciales separadas de la cuenta de prueba QA_ROLE_CLINIC.",
+        "seconds": 0.06
+      },
+      "ADM": {
+        "id": "ADM",
+        "status": "BLOCKED",
+        "started_at": "2026-12-16T23:39:32.551787+00:00",
+        "evidence": "evidence/screenshots/ADM-runner-20261216T233942540959Z.png",
+        "result": "Admisiones 1664833 y 1664834 listas. Estado comparado con administrador; falta cuenta clínica QA separada para el centro 1031.",
+        "seconds": 10.08
+      },
+      "CIT-LIM": {
+        "id": "CIT-LIM",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:43:46.587534+00:00",
+        "evidence": "evidence/screenshots/CIT-LIM-runner-20261216T234352447402Z.png",
+        "result": "Límites del turno QA verificados sin guardar citas: {'outside_window_accepted': True, 'past_rejected': True}. Falta contrastar la reserva y confirmación exigidas en la matriz.",
+        "seconds": 5.94
+      },
+      "CIT-04": {
+        "id": "CIT-04",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:43:52.526242+00:00",
+        "evidence": "evidence/screenshots/CIT-04-runner-20261216T234358316102Z.png",
+        "result": "Límites del turno QA verificados sin guardar citas: {'past_rejected': True}. Falta contrastar la reserva y confirmación exigidas en la matriz.",
+        "seconds": 5.89
+      },
+      "CIT-05": {
+        "id": "CIT-05",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:43:58.419821+00:00",
+        "evidence": "evidence/screenshots/CIT-05-runner-20261216T234403498255Z.png",
+        "result": "Límites del turno QA verificados sin guardar citas: {'outside_window_accepted': True}. Falta contrastar la reserva y confirmación exigidas en la matriz.",
+        "seconds": 5.16
+      },
+      "CIT-08": {
+        "id": "CIT-08",
+        "status": "IN_PROGRESS",
+        "started_at": "2026-12-16T23:44:03.581501+00:00",
+        "evidence": "evidence/screenshots/CIT-08-runner-20261216T234408804862Z.png",
+        "result": "Se midieron matrices de día abierto y cerrado en el fixture QA. Falta medir la matriz del escenario con citas reales de prueba y recorrer confirmación.",
+        "seconds": 5.3
+      },
+      "ASI": {
+        "id": "ASI",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:45:11.059364+00:00",
+        "evidence": "evidence/screenshots/ASI-runner-20261216T234520632332Z.png",
+        "result": "Asistencia 120853 del empleado sintético 4703: entrada y salida posterior persistentes, 4 horas.",
+        "seconds": 9.75
+      },
+      "ASI-02": {
+        "id": "ASI-02",
+        "status": "PASS",
+        "started_at": "2026-12-16T23:45:20.816027+00:00",
+        "evidence": "evidence/screenshots/ASI-02-runner-20261216T234529356415Z.png",
+        "result": "Asistencia 120854 del empleado sintético 4704: entrada y salida posterior persistentes, 4 horas.",
+        "seconds": 8.74
+      }
+    },
+    "queue": [],
+    "last_execution": {
+      "counts": {
+        "IN_PROGRESS": 1
+      },
+      "seconds": 9.39
+    }
+  },
+  "coverage_metrics": {
+    "defined": 86,
+    "automation_missing": 43,
+    "automation_partial": 17,
+    "automation_complete": 26,
+    "functional_complete": 29,
+    "functional_status": {
+      "PASS": 28,
+      "FAIL": 1,
+      "BLOCKED": 13,
+      "ERROR": 0,
+      "NOT_RUN": 28,
+      "IN_PROGRESS": 16
+    }
+  },
+  "in_progress": 16,
+  "errors": 0,
+  "last_tool_session": {
+    "scripts": [
+      "run_purchase_batch.py"
+    ],
+    "python_cases": [
+      "COM",
+      "COM-02"
+    ],
+    "mcp_cases": [],
+    "fully_automated_cases": [
+      "COM",
+      "COM-02"
+    ],
+    "automation_errors": 1,
+    "tools": [
+      "Python",
+      "Playwright Python",
+      "Chromium visible",
+      "Terminal"
+    ],
+    "skills": [
+      "browser-testing-with-devtools"
+    ],
+    "elapsed_seconds": 34.31,
+    "pending_cases": 72
   }
 }

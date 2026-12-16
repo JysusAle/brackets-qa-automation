@@ -12,53 +12,53 @@
 {\Huge\bfseries\color{navy} Auditoría funcional QA\par}\vspace{.45cm}
 {\LARGE Brackets Odoo 19\par}\vspace{.6cm}
 {\large Evidencia real del ambiente QA\par}\vfill
-\begin{tabular}{lr}Base de datos:& \texttt{mig19\_qa\_demo}\\Requisitos trazados:& 36\\Casos planificados:& 86 (85 + 1)\\Casos intentados:& 8\\PASS / FAIL:& 2 / 0\\BLOCKED / NOT RUN:& 6 / 78\\Fecha de corte:& 16 de diciembre de 2026\end{tabular}
+\begin{tabular}{lr}Base de datos:& \texttt{mig19\_qa\_demo}\\Requisitos trazados:& 36\\Casos planificados:& 86 (85 + 1)\\Casos intentados:& 24\\PASS / FAIL:& 7 / 1\\BLOCKED / NOT RUN:& 9 / 53\\Fecha de corte:& 16 de diciembre de 2026\end{tabular}
 \vfill\end{titlepage}
 \section{Resumen ejecutivo}
-La sesión se autenticó con la credencial local de QA. La suite contiene 86 casos (85 heredados y una comprobación automatizada de solo lectura). Se intentaron 8 (9.3\%); 2 aprobaron, 0 fallaron, 6 están bloqueados y 78 no se han ejecutado. La tasa PASS respecto de intentados fue 2/8 (25.0\%). Los bloqueados no se consideran PASS ni FAIL.
+La sesión se autenticó con la credencial local de QA. La suite contiene 86 casos (85 heredados y una comprobación automatizada de solo lectura). Se intentaron 24 (27.9\%); 7 aprobaron, 1 fallaron, 9 están bloqueados y 53 no se han ejecutado. La tasa PASS respecto de intentados fue 7/24 (29.2\%). Los bloqueados no se consideran PASS ni FAIL.
 
-La cobertura de trazabilidad es 36/36 requisitos asociados a casos (100\% de cobertura de diseño). La cobertura funcional ejecutada es 9.3\%. No se declara que el sistema funcione correctamente: estabilidad insuficiente para calcular, 0 errores de consola observados en el recorrido principal y flujos críticos aún pendientes.
+La cobertura de trazabilidad es 36/36 requisitos asociados a casos (100\% de cobertura de diseño). La cobertura funcional ejecutada es 27.9\%. No se declara que el sistema funcione correctamente: estabilidad insuficiente para calcular, 0 errores de consola observados en el recorrido principal y flujos críticos aún pendientes.
 
 \section{Método y límites}
 Se revisaron 93 páginas de \textit{Documentacion.pdf} y 47 páginas de \textit{Flujo de reunion de seguimiento.pdf}, texto e imágenes. El ambiente QA se usó como evidencia funcional; el repositorio local se usó solo como referencia técnica. No se comparó el hash ni la versión desplegada con el repositorio.
 
-Los datos fueron sintéticos y marcados QA-RUN. No se registraron pagos, no se timbraron CFDI, no se enviaron mensajes externos y no se modificaron sesiones POS compartidas. Pytest no se pudo ejecutar en este runtime por falta de paquetes y restricción DNS de instalación.
+Los datos fueron sintéticos y marcados QA-RUN. No se registraron pagos, no se timbraron CFDI, no se enviaron mensajes externos y no se modificaron sesiones POS compartidas. Pytest/Playwright se instalaron en un `.venv` local; el navegador funcional corre headed con slow motion de 300 ms. La autenticación con la base explícita funcionó; la comprobación integral quedó bloqueada porque no se confirmó el estado de pago de la admisión.
 
 \section{Resultados por módulo}
 \small\begin{longtable}{p{7.4cm}rrrr}\toprule Módulo & Casos & PASS & BLOCKED & NOT RUN\\\midrule
-Aprobaciones & 3 & 0 & 0 & 3 \\
-Asistencias & 3 & 0 & 0 & 3 \\
-Atención médica & 8 & 0 & 1 & 7 \\
+Aprobaciones & 3 & 0 & 0 & 2 \\
+Asistencias & 3 & 0 & 1 & 0 \\
+Atención médica & 8 & 3 & 0 & 0 \\
 AUS & 1 & 0 & 0 & 1 \\
-AUTO-E2E-READONLY & 1 & 0 & 0 & 1 \\
-Chat-Tonic & 2 & 0 & 0 & 2 \\
-Citas & 8 & 0 & 1 & 7 \\
+AUTO-E2E-READONLY & 1 & 0 & 0 & 0 \\
+Chat-Tonic & 2 & 0 & 2 & 0 \\
+Citas & 8 & 0 & 0 & 7 \\
 Compras & 2 & 0 & 0 & 2 \\
 Configuración y clínicas & 3 & 0 & 0 & 3 \\
 Especialidades y tratamientos & 2 & 0 & 0 & 2 \\
-Facturación & 7 & 0 & 0 & 7 \\
-Flujos E2E & 6 & 0 & 1 & 5 \\
-Historia clínica & 2 & 1 & 0 & 1 \\
-Inventario & 10 & 0 & 0 & 10 \\
+Facturación & 7 & 0 & 1 & 6 \\
+Flujos E2E & 6 & 0 & 1 & 4 \\
+Historia clínica & 2 & 1 & 0 & 0 \\
+Inventario & 10 & 0 & 1 & 9 \\
 Monedero electrónico & 3 & 0 & 0 & 3 \\
-Odontograma & 2 & 0 & 0 & 2 \\
-Pacientes & 2 & 1 & 0 & 1 \\
+Odontograma & 2 & 0 & 0 & 0 \\
+Pacientes & 2 & 2 & 0 & 0 \\
 Personal médico & 2 & 0 & 0 & 2 \\
-POS, caja y pagos & 6 & 0 & 2 & 4 \\
-Recursos y agenda & 3 & 0 & 0 & 3 \\
+POS, caja y pagos & 6 & 0 & 0 & 6 \\
+Recursos y agenda & 3 & 0 & 0 & 2 \\
 Regresión documental & 2 & 0 & 0 & 2 \\
-Seguridad y roles & 3 & 0 & 0 & 3 \\
-Solicitudes express & 3 & 0 & 0 & 3 \\
-Turnero & 2 & 0 & 1 & 1 \\
+Seguridad y roles & 3 & 0 & 3 & 0 \\
+Solicitudes express & 3 & 1 & 0 & 1 \\
+Turnero & 2 & 0 & 0 & 1 \\
 \bottomrule\end{longtable}\normalsize
 
 \section{Flujo E2E observado}
 Se creó el paciente sintético \texttt{QA-RUN-20261216-P01 Sintetico} (ID 658685; HC17). Se reservó y confirmó un turno para el 17/12/2026 10:00–10:15 en 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. El turno mostró estado Registrado tras confirmar.
 
-El paciente mostró una venta y una reunión. La venta \texttt{S542021} contenía una línea del tratamiento, cantidad 1, total \$0.00 MXN, estado Cotización. La admisión \texttt{1664819} contenía paciente, sucursal y tratamiento correctos; estado Registrado, pago No Pagada, sin médico. El Turnero devolvió “No hay pacientes en espera”. No se intentó pagar el importe cero.
+En la reanudación, el paciente mostró una venta y una reunión. La venta \texttt{S542021} contenía una línea del tratamiento y total \$0.00 MXN; la etapa visible era Orden de venta, distinta del estado Cotización anotado en el corte anterior. La admisión \texttt{1664819} mostró paciente, sucursal, tratamiento y estado Registrado. Su formulario no expuso el campo de pago No Pagada. El pago no se intentó.
 
 \subsection{Bloqueo de pago y causa probable}
-En esta instancia, la cotización de cero pesos bloqueó el recorrido posterior. El origen no se confirmó. Causa probable: configuración del producto o lista de precios; se requiere cotejo en el desplegado. En el repositorio, \path{sale_request_mixin.py:141--147} obtiene el precio desde la lista o el precio del producto. \path{medical.py:245--254} mueve a En Espera cuando todas las líneas están pagadas; \path{medical_admission_turner.py:35--45} filtra solo ese estado. Esto explica la cola vacía sin confirmar si el tratamiento debía costar cero.
+En esta instancia, el importe cero y la etapa actual de venta impiden cerrar el recorrido. El origen del importe no se confirmó. Causa probable: configuración del producto o lista de precios; se requiere cotejo en el desplegado. En el repositorio, \path{sale_request_mixin.py:141--147} obtiene el precio desde la lista o el precio del producto. \path{medical.py:245--254} mueve a En Espera cuando todas las líneas están pagadas; \path{medical_admission_turner.py:35--45} filtra solo ese estado. La vista de admisión que se abrió no mostró el estado de pago.
 
 \section{Otros resultados y riesgos}
 El registro del paciente persistió al navegar a otra aplicación. Se generó la Historia clínica PDF y se verificó el nombre sintético y HC17. Las sesiones POS visibles eran preexistentes/compartidas; no se abrieron ni cerraron. El número de defectos actuales confirmados es cero; no equivale a aprobación.
@@ -72,15 +72,30 @@ El registro del paciente persistió al navegar a otra aplicación. Se generó la
 
 \section{Evidencias visuales}
 \begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/PAC-001-patient-persisted-20261216.png}}\caption{Paciente sintético persistido (PAC-001-patient-persisted-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/PAC-02-persisted-detail-20261216.png}}\caption{PAC-02: persona P02 persistida, Es paciente marcado (PAC-02-persisted-detail-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ODO-02-adult-type-reloaded-20261216.png}}\caption{ODO-02: tipo Adulto persistido tras recarga (ODO-02-adult-type-reloaded-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ODO-02-new-editor-20261216.png}}\caption{Editor de odontograma Adulto; diente sintético en prueba (ODO-02-new-editor-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ODO-02-persisted-after-reload-20261216.png}}\caption{ODO-02: historial general sin registro tras recarga (ODO-02-persisted-after-reload-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/RES-01-type-search-diagnostico-20261216.png}}\caption{RES-01: selector solo ofrece crear el tipo Diagnóstico (RES-01-type-search-diagnostico-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ASI-02-employee-saved-20261216.png}}\caption{Empleado QA-RUN sintético guardado; sin datos de contacto (ASI-02-employee-saved-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ASI-02-host-502-retry-20261216.png}}\caption{Asistencias bloqueada por HTTP 502 del host QA (ASI-02-host-502-retry-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ASI-02-employee-unique-extended-20261216.png}}\caption{Búsqueda extendida del empleado sintético sin fila visible (ASI-02-employee-unique-extended-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ASI-02-attendance-synthetic-search-20261216.png}}\caption{Asistencias sin registro para el token sintético (ASI-02-attendance-synthetic-search-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/INV-04-qa-location-search-20261216.png}}\caption{Ubicaciones sin recursos aislados QA-RUN (INV-04-qa-location-search-20261216.png).}\end{figure}
 \begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/CIT-001-confirmed-20261216.png}}\caption{Turno confirmado con relación paciente, sucursal y tratamiento (CIT-001-confirmed-20261216.png).}\end{figure}
 \begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/E2E-01-sale-order-zero-20261216.png}}\caption{Orden de venta asociada, importe cero; no se pagó (E2E-01-sale-order-zero-20261216.png).}\end{figure}
 \begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/ADM-001-registered-unpaid-20261216.png}}\caption{Admisión sintética en Registrado y No Pagada (ADM-001-registered-unpaid-20261216.png).}\end{figure}
 \begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png}}\caption{Turnero sin admisiones en espera (TUR-001-no-waiting-admissions-20261216.png).}\end{figure}
 \begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/HIS-001-report-first-page-1.png}}\caption{PDF de historia clínica generado para el paciente sintético (HIS-001-report-first-page-1.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/AUTO-E2E-READONLY-root-reload-20261216.png}}\caption{Apertura de la raíz QA en Chromium headed local (AUTO-E2E-READONLY-root-reload-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/AUTO-E2E-READONLY-patient-20261216.png}}\caption{Paciente sintético y relaciones visibles (AUTO-E2E-READONLY-patient-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/AUTO-E2E-READONLY-sale-20261216.png}}\caption{Venta relacionada, total \$0.00 MXN (AUTO-E2E-READONLY-sale-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/AUTO-E2E-READONLY-retry-error-20261216.png}}\caption{Admisión registrada; el detalle no muestra el campo de pago (AUTO-E2E-READONLY-retry-error-20261216.png).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.88\linewidth,height=0.38\textheight,keepaspectratio]{\detokenize{../evidence/screenshots/HIS-02-admission-unavailable-20261216.png}}\caption{HIS-02: ruta de admisión devolvió al lanzador (HIS-02-admission-unavailable-20261216.png).}\end{figure}
 
 \section{Trazabilidad y estado de casos}
 La matriz asocia los 36 requisitos documentados con uno o más casos. El CSV mantiene los 86 casos con referencia, precondiciones, datos sintéticos, pasos, esperado, obtenido, estado y evidencia. No se incluyen imágenes con información de pacientes preexistentes.
 
 \section{Reproducción}
-Seguir \texttt{README.md}; cargar `.env` localmente y usar los IDs sintéticos actuales si se ejecuta \path{test_e2e_observed_run.py}. Instalar requirements y Chromium. Los resultados actuales son manuales y los scripts de Pytest no se han ejecutado por la limitación de dependencias.
+Seguir \texttt{README.md}; cargar `.env` localmente y usar los IDs sintéticos actuales si se ejecuta \path{test_e2e_observed_run.py}. La prueba parte de la raíz QA y usa Chromium headed local. Verificar el estado de pago desde la vista adecuada antes de cerrar el caso.
 \end{document}

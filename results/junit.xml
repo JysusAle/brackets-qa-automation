@@ -1,257 +1,172 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="Brackets Odoo QA" tests="86" failures="0" errors="0" skipped="84">
+<testsuite name="Brackets Odoo QA" tests="86" failures="1" errors="0" skipped="74">
   <testcase classname="Configuración" name="CFG">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="easi_medical_center / easi_areas_attention" name="CTR">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="easi_medical_personnel / easi_medical_treatment" name="ESP">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="appointment_community / easi_medical_center" name="REC">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="easi_medical_personnel" name="MED">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="easi_patient" name="PAC" status="passed" />
   <testcase classname="easi_clinic_history / kgc_odontogram_api" name="ODO">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. BLOCKED: en P02 se seleccionó el tipo Adulto y persistió tras recargar; el odontograma inicial/nuevo abrió y mostró “No records”. Se intentó una marca sintética en el diente 18 y guardar, pero tras guardar/recargar no apareció marca ni registro en General History. No se confirma defecto funcional; la creación/persistencia quedó bloqueada por el control/editor visible.</skipped></testcase>
   <testcase classname="easi_attention_appointment / appointment_community" name="CIT">
-    <skipped message="BLOCKED: Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago." />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago.</skipped></testcase>
   <testcase classname="easi_attention_appointment" name="CIT-LIM">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.</skipped></testcase>
   <testcase classname="easi_attention_appointment" name="AUS">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el único turno sintético disponible es el P01 del 17/12/2026 y sigue siendo registro existente; el caso depende del cron/fecha de ausencia. No se duplicó, canceló ni alteró ese turno.</skipped></testcase>
   <testcase classname="easi_sale" name="POS">
-    <skipped message="BLOCKED: BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida." />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida.</skipped></testcase>
   <testcase classname="easi_sale" name="CAJ">
-    <skipped message="BLOCKED: BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes." />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes.</skipped></testcase>
   <testcase classname="easi_sale" name="PAG">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): la orden sintética S542021 tiene total $0.00 MXN y no puede pagarse según las reglas de la campaña. No se registró pago.</skipped></testcase>
   <testcase classname="easi_sale_attention_appointment" name="TUR">
-    <skipped message="BLOCKED: BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena." />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. La admisión sintética 1664819 se reabrió Pagada y En Espera. Turnero mostró que no hay pacientes en espera para la sesión actual. Pendiente comprobar elegibilidad por médico y centro.</skipped></testcase>
   <testcase classname="easi_medical_attention / easi_clinic_history_attention" name="ADM">
-    <skipped message="BLOCKED: Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico." />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. La admisión 1664819 persistió En Atención al reabrirla. Falta comprobar toda la transición por el flujo de atención.</skipped></testcase>
   <testcase classname="easi_sale_attention_requests" name="ASG">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. Asignación inicial guardada y verificada tras reabrir 1664819. El historial registra fecha, admisión, sucursal, médico nuevo, causa QA y actor. HC17 y Chilpancingo se mantienen y la ficha está En Atención. El médico anterior está vacío. Pendiente verificar una sustitución entre dos médicos con la atención ya iniciada.</skipped></testcase>
   <testcase classname="easi_attention_requests / easi_sale_attention_requests" name="EXP">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="easi_medical_stock_location_route / easi_sale_attention_requests" name="INS">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: la solicitud express necesita salida vinculada a atención y stock QA; la admisión P01 sigue Registrado/No Pagada y no hay ubicación aislada. No se creó solicitud ni se descontó existencia.</skipped></testcase>
   <testcase classname="easi_medical_stock_location_route" name="SAL">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="easi_medical_stock_location_route" name="TRA">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="easi_medical_stock_location_route" name="RUT">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: no hay ubicaciones QA-RUN de origen/tránsito/clínica visibles. No se creó ni procesó transferencia en ubicaciones compartidas.</skipped></testcase>
   <testcase classname="easi_medical_stock_location_route" name="REA">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: no hay ubicación/producto QA aislados para cambiar mínimos/máximos y recibir stock. No se modificaron reglas ni existencias.</skipped></testcase>
   <testcase classname="purchase / easi_medical_stock_location_route" name="COM">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: confirmar/recibir una compra afectaría stock del almacén. No se encontró ubicación QA-RUN; no se usó almacén/proveedor/producto compartidos.</skipped></testcase>
   <testcase classname="easi_medical_attention / easi_medical_approvals" name="FIR">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="approvals_community / easi_medical_approvals" name="APR">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.</skipped></testcase>
   <testcase classname="easi_medical_attention" name="FIN">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Cierre y venta única persistentes. Falta comprobar tiempos y rechazo de dependencias incompletas. Venta sintética confirmada con total cero.</skipped></testcase>
   <testcase classname="easi_clinic_history / easi_medical_attention_documents" name="HIS" status="passed" />
   <testcase classname="easi_sale / account" name="FAC">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.</skipped></testcase>
   <testcase classname="easi_sale / account" name="FAG">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.</skipped></testcase>
   <testcase classname="easi_sale / account" name="DEV">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.</skipped></testcase>
   <testcase classname="easi_sale" name="MON">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.</skipped></testcase>
   <testcase classname="hr_attendance" name="ASI">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. BLOCKED: el formulario mostró el empleado QA-RUN-20261216-ASI-01 tras Guardar, pero al reabrir Empleados y filtrar token no apareció una fila tras espera extendida. Asistencias filtrada también quedó vacía; entrada/salida no ejecutadas. No recrear hasta reconciliar.</skipped></testcase>
   <testcase classname="hr_attendance / integración por identificar" name="REC-FAC">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="chattonic / chattonic_appointment" name="CHAT">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.</skipped></testcase>
   <testcase classname="easi_medical_center / security" name="PER">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.</skipped></testcase>
   <testcase classname="Por identificar en PDF" name="REG">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (caso compuesto): las observaciones históricas abarcan agenda, catálogo, POS, inventario y permisos; no hay un escenario único ni un recurso QA aislado para reproducirlas todas. Las subpartes ya ejecutadas conservan sus resultados individuales; el resto depende de los prerrequisitos documentados. No se infiere defecto de notas históricas.</skipped></testcase>
   <testcase classname="Integración" name="E2E-01">
-    <skipped message="BLOCKED: Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre." />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre.</skipped></testcase>
   <testcase classname="Integración" name="E2E-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.</skipped></testcase>
   <testcase classname="Integración" name="E2E-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.</skipped></testcase>
   <testcase classname="Integración" name="E2E-04">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.</skipped></testcase>
   <testcase classname="Integración" name="E2E-05">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencias): los recorridos end-to-end pendientes necesitan datos aislados de cita, pago o stock; los prerrequisitos de tipo de turno y ubicación QA no están disponibles y el run clínico existente está bloqueado por $0.00. No se crearon operaciones duplicadas.</skipped></testcase>
   <testcase classname="Seguridad" name="E2E-06">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.</skipped></testcase>
   <testcase classname="Módulos de asistencia" name="CFG-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="Catálogos médicos" name="ESP-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
   <testcase classname="Recursos/citas" name="RES-01">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. BLOCKED: en Crear turno médico desde el paciente sintético P02, el selector Tipo de turno buscado por “Diagnóstico” ofreció únicamente Crear “Diagnóstico” y Crear y editar; no apareció un tipo existente. No se creó un tipo global ni se reservó un turno. No se pudo validar disponibilidad de slots.</skipped></testcase>
   <testcase classname="Personal médico" name="MED-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
-  <testcase classname="Pacientes/contactos" name="PAC-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el caso requiere crear o modificar catálogos/recursos globales. Las búsquedas de tipo de turno, tratamiento y ubicación no encontraron un recurso QA aislado. No se cambió configuración compartida.</skipped></testcase>
+  <testcase classname="Pacientes/contactos" name="PAC-02" status="passed" />
   <testcase classname="Odontograma" name="ODO-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. BLOCKED: el paciente sintético QA-RUN P02 (ID 658689, HC24) conserva Tipo de odontograma Adulto después de recargar. La vista Inicial/New se abrió; General History mostró “No records”. Se intentó registrar una marca sintética en diente 18 y guardar, pero tras recargar no quedó marca ni historial visible. No se atribuye aún a defecto de aplicación.</skipped></testcase>
   <testcase classname="Citas" name="CIT-04">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.</skipped></testcase>
   <testcase classname="Citas" name="CIT-05">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.</skipped></testcase>
   <testcase classname="Citas" name="CIT-06">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.</skipped></testcase>
   <testcase classname="Citas" name="CIT-07">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.</skipped></testcase>
   <testcase classname="Citas" name="CIT-08">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.</skipped></testcase>
   <testcase classname="Calendario" name="CIT-09">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): el selector de turno solo ofreció crear el tipo “Diagnóstico”; no había tipo de turno existente que permitiera buscar slots. No se creó tipo global ni cita.</skipped></testcase>
   <testcase classname="POS/ventas" name="POS-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja.</skipped></testcase>
   <testcase classname="POS" name="POS-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): las sesiones POS observadas eran preexistentes/compartidas y no hay una sesión de campaña aislada. No se abrió, cobró ni cerró ninguna caja.</skipped></testcase>
   <testcase classname="POS/caja" name="CAJ-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">La búsqueda de sesiones abiertas identificadas QA-RUN devolvió cero. El criterio exige caja aislada de campaña antes de operar.</skipped></testcase>
   <testcase classname="Turnero" name="TUR-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.</skipped></testcase>
   <testcase classname="Atención médica" name="ADM-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Paciente sintético, centro y estado persistieron. Falta comparar editabilidad con un usuario de clínica y un estado distinto.</skipped></testcase>
   <testcase classname="Atención médica" name="ASG-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. Asignación inicial guardada y verificada tras reabrir 1664819. El historial registra fecha, admisión, sucursal, médico nuevo, causa QA y actor. HC17 y Chilpancingo se mantienen y la ficha está En Atención. El médico anterior está vacío. Pendiente verificar una sustitución entre dos médicos con la atención ya iniciada.</skipped></testcase>
   <testcase classname="Solicitudes/ventas" name="EXP-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="Solicitudes/POS" name="EXP-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencia): la admisión sintética existente está Registrado/No Pagada y el Turnero no ofrece paciente En Espera. No se puede probar atención, insumo express, firma, aprobación o cierre sin resolver el importe cero; no se mutó la admisión.</skipped></testcase>
   <testcase classname="Inventario/atención" name="INV-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: necesita admisión apta y stock QA. La admisión sintética existente sigue Registrado/No Pagada y no hay ubicación QA aislada; no se generó picking.</skipped></testcase>
   <testcase classname="Inventario/atención" name="INV-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: no hay atención clínica válida ni ubicación/producto QA aislados para probar insumos facturables; no se creó salida ni se alteró total.</skipped></testcase>
   <testcase classname="Inventario" name="INV-04">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="Inventario/compras" name="INV-05">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: no hay ubicaciones/productos QA aislados para reabastecimiento. No se cambiaron mínimos/máximos ni se recibió compra.</skipped></testcase>
   <testcase classname="Inventario/permisos" name="INV-06">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED: requiere perfiles autorizados para clínicas A/B; solo se configuró credencial admin de campaña y no hay usuarios QA alternos aprobados. No se probó acceso cruzado.</skipped></testcase>
   <testcase classname="Compras/contactos" name="COM-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED: no se recibió orden de compra porque no hay ubicación de destino QA-RUN identificada. Se preservó el stock existente y no se confirmó compra.</skipped></testcase>
   <testcase classname="Aprobaciones" name="APR-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Aprobación persistente con actor y fecha en 1664819. Falta ejercicio de rechazo y cotejo con registro fuente de aprobación.</skipped></testcase>
   <testcase classname="Aprobaciones" name="APR-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">1664819: dominios de cuatro estrellas y aprobado incluyen la ficha. Rechazado y tres estrellas la excluyen. Pendiente comprobar filtros desde el menú de lista.</skipped></testcase>
   <testcase classname="Atención médica" name="FIR-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="Atención médica" name="FIR-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    </testcase>
   <testcase classname="Historia clínica" name="HIS-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <failure message="En el segundo intento, tras la espera extendida, Odoo mostró «Ocurrió un error» al generar Historia Clínica con Notas para la admisión 1664819. No se verificó PDF. Causa pendiente de diagnóstico.">evidence/screenshots/HIS-02-extended-observation.png</failure></testcase>
   <testcase classname="Facturación" name="FAC-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.</skipped></testcase>
   <testcase classname="Facturación" name="FAC-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.</skipped></testcase>
   <testcase classname="POS/facturación" name="FAG-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.</skipped></testcase>
   <testcase classname="POS/facturación" name="DEV-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (dependencia financiera): no hay una factura/venta pagada de campaña para factura global o devolución; el pedido sintético existente es de $0.00 MXN. No se generó documento financiero.</skipped></testcase>
   <testcase classname="Wallet/POS" name="MON-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.</skipped></testcase>
   <testcase classname="Wallet/POS" name="MON-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (prerrequisito): no existe saldo/monedero sintético aislado y no hay sesión POS de campaña autorizada para recarga/uso. No se cargó ni debitó saldo.</skipped></testcase>
   <testcase classname="Asistencias" name="ASI-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. BLOCKED: ficha QA-RUN-20261216-ASI-01 mostrada tras Guardar, pero la reconsulta del listado quedó vacía. Asistencias no tiene fila del token; Nuevo precargó Administrator y se cerró el borrador sin guardar. No duplicar ficha.</skipped></testcase>
   <testcase classname="Asistencias" name="ASI-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED: Face Recognition requiere foto de referencia y muestra ficticia autorizada. No existe muestra aprobada en esta campaña; no se subió foto ni cambió la configuración facial.</skipped></testcase>
   <testcase classname="Integración" name="CHAT-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED (sandbox): no se verificó un entorno autorizado para CFDI/PAC o mensajería. No se timbró CFDI ni se envió mensaje externo.</skipped></testcase>
   <testcase classname="Seguridad" name="PER-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.</skipped></testcase>
   <testcase classname="Seguridad" name="PER-03">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="BLOCKED">BLOCKED (prerrequisito): las credenciales aprobadas de campaña solo permiten el perfil administrador; no hay usuarios de prueba aprovisionados para clínica/coordinación ni para comparar permisos. No se intentó acceso con credenciales ajenas.</skipped></testcase>
   <testcase classname="Regresión" name="REG-02">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="NOT_RUN">Antecedente del corte anterior. BLOCKED (caso compuesto): QR/precio dependen de venta y caja POS de QA; insumos/calendario/aprobaciones dependen de admisión activa, stock y roles. La orden existente es $0.00, POS/stock no están aislados y los criterios de calificación/visibilidad son notas históricas/tentativas. Sin escenario seguro completo; se conservan resultados por subcaso y no se reporta FAIL.</skipped></testcase>
   <testcase classname="Verificación E2E automatizada de solo lectura" name="AUTO-E2E-READONLY">
-    <skipped message="NOT_RUN: pendiente de ejecución" />
-  </testcase>
+    <skipped message="IN_PROGRESS">Antecedente del corte anterior. Parcial/BLOCKED: desde la raíz indicada, el login respondió y la autenticación tuvo éxito en Chromium local headed. Se verificó el paciente sintético con 1 venta y 1 reunión; venta S542021 vinculada con línea Diagnostico Ortodoncia y total $0.00 MXN. La etapa visible actual es “Orden de venta”, en discrepancia con la cotización descrita en el checkpoint anterior. La admisión 1664819 muestra Registrado y el tratamiento correcto, pero su formulario no muestra el campo “No Pagada”; no se pudo confirmar el estado de pago desde la lista. No se pagó ni modificó ningún registro. Resultado bloqueado hasta validar ese campo en la vista correcta y reconciliar el estado de la venta.</skipped></testcase>
 </testsuite>
