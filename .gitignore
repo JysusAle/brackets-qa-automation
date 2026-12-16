@@ -13,12 +13,33 @@ __pycache__/
 # Sesiones y autenticación
 storage_state.json
 auth.json
+*cookies*.json
+*storage_state*.json
+*auth_state*.json
+*token*
+*secret*
+.auth/
+playwright/.auth/
 .codex/
 .playwright/
+.playwright-mcp/
+*.webm
 
 # Registros potencialmente sensibles
 *.har
 *.log
 *.zip
 *.tar.gz
+evidence/traces/
+evidence/console/
+evidence/network/
+evidence/playwright/
 
+
+# LaTeX build intermediates
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,19 +1,21 @@
 {
   "campaign": "Brackets Odoo 19 QA",
-  "updated_at": "2026-12-16T05:45:10+00:00",
+  "updated_at": "2026-12-16T06:07:48+00:00",
   "phase": "ejecución funcional en curso; E2E parcial bloqueado por importe cero y dependencia de pago",
   "environment": {
     "url": "https://qamxbrackets.asimov.com.mx/web/login?redirect=%2Fodoo%3Fdb%3Dmig19_qa_demo",
     "database": "mig19_qa_demo",
-    "authenticated": true,
+    "authenticated": false,
     "credential_source": ".env",
-    "credential_value_recorded": false
+    "credential_value_recorded": false,
+    "authenticated_during_campaign": true,
+    "browser_session_closed": true
   },
   "source_documents": {
     "Documentacion.pdf": "read all 93 pages text and visual review",
     "Flujo de reunion de seguimiento.pdf": "read all 47 pages text and visual review"
   },
-  "planned_cases": 85,
+  "planned_cases": 86,
   "executed": 2,
   "passed": 2,
   "failed": 0,
@@ -45,16 +47,632 @@
     "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
     "evidence/screenshots/E2E-01-admission-list-20261216.png",
     "evidence/screenshots/ADM-001-registered-unpaid-20261216.png",
-    "evidence/screenshots/HIS-001-report-generated-20261216.png",
     "evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png",
+    "evidence/screenshots/HIS-001-report-first-page-1.png",
     "evidence/Historia-clinica-QA-RUN-20261216-P01.pdf"
   ],
   "pytest_attempt": {
     "attempted": true,
     "exit_code": 1,
-    "reason": "Module pytest not installed; pip install blocked by restricted DNS. No local pytest cases collected."
+    "reason": "pytest no disponible; pip install limitado por DNS. No se recolectaron tests Python."
   },
-  "notes": "8 de 85 casos explorados manualmente. PASS=2; BLOCKED=6 con evidencia/razón; NOT_RUN=77 pendientes de ejecución. No se realizaron pagos ni cambios en sesiones compartidas.",
+  "notes": "85 casos heredados + 1 caso automatizado de solo lectura. 8 intentados: 2 PASS, 6 BLOCKED, 0 FAIL; 78 NOT_RUN. Sin defectos de aplicación confirmados.",
   "attempted": 8,
-  "not_run": 77
+  "not_run": 78,
+  "original_cases": 85,
+  "additional_cases": 1,
+  "case_statuses": [
+    {
+      "id": "CFG",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CTR",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ESP",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "REC",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "MED",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "PAC",
+      "status": "PASS",
+      "result": "PASS: Paciente QA-RUN-20261216-P01 Sintetico (ID 658685, HC17) creado y reconsultado después de navegar/recargar; registro persistente con flag Es paciente. Solo datos de prueba.",
+      "evidence": "evidence/screenshots/PAC-001-patient-persisted-20261216.png",
+      "defect": ""
+    },
+    {
+      "id": "ODO",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CIT",
+      "status": "BLOCKED",
+      "result": "Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago.",
+      "evidence": "evidence/screenshots/CIT-001-confirmed-20261216.png; evidence/screenshots/CIT-001-patient-relations-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png; evidence/screenshots/E2E-01-admission-list-20261216.png",
+      "defect": ""
+    },
+    {
+      "id": "CIT-LIM",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "AUS",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "POS",
+      "status": "BLOCKED",
+      "result": "BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida.",
+      "evidence": "Observación del tablero POS en sesión QA, 2026-12-16; captura omitida para no exponer saldos de sesiones preexistentes.",
+      "defect": ""
+    },
+    {
+      "id": "CAJ",
+      "status": "BLOCKED",
+      "result": "BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes.",
+      "evidence": "Observación del tablero POS en sesión QA, 2026-12-16; captura omitida para no exponer saldos de sesiones preexistentes.",
+      "defect": ""
+    },
+    {
+      "id": "PAG",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "TUR",
+      "status": "BLOCKED",
+      "result": "BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena.",
+      "evidence": "evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png",
+      "defect": ""
+    },
+    {
+      "id": "ADM",
+      "status": "BLOCKED",
+      "result": "Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico.",
+      "evidence": "evidence/screenshots/ADM-001-registered-unpaid-20261216.png",
+      "defect": ""
+    },
+    {
+      "id": "ASG",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "EXP",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "INS",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "SAL",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "TRA",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "RUT",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "REA",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "COM",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FIR",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "APR",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FIN",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "HIS",
+      "status": "PASS",
+      "result": "PASS: se generó Historia clínica .pdf desde la admisión sintética. El PDF descargado contiene el nombre de QA-RUN-20261216-P01 y HC17; no se enviaron documentos externamente.",
+      "evidence": "evidence/screenshots/HIS-001-report-first-page-1.png; evidence/Historia-clinica-QA-RUN-20261216-P01.pdf",
+      "defect": ""
+    },
+    {
+      "id": "FAC",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FAG",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "DEV",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "MON",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ASI",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "REC-FAC",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CHAT",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "PER",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "REG",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "E2E-01",
+      "status": "BLOCKED",
+      "result": "Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre.",
+      "evidence": "evidence/screenshots/CIT-001-confirmed-20261216.png; evidence/screenshots/CIT-001-patient-relations-20261216.png; evidence/screenshots/E2E-01-sale-order-zero-20261216.png; evidence/screenshots/E2E-01-admission-list-20261216.png; evidence/screenshots/ADM-001-registered-unpaid-20261216.png",
+      "defect": ""
+    },
+    {
+      "id": "E2E-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "E2E-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "E2E-04",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "E2E-05",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "E2E-06",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CFG-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ESP-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "RES-01",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "MED-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "PAC-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ODO-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CIT-04",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CIT-05",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CIT-06",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CIT-07",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CIT-08",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CIT-09",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "POS-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "POS-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CAJ-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "TUR-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ADM-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ASG-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "EXP-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "EXP-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "INV-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "INV-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "INV-04",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "INV-05",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "INV-06",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "COM-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "APR-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "APR-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FIR-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FIR-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "HIS-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FAC-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FAC-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "FAG-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "DEV-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "MON-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "MON-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ASI-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "ASI-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "CHAT-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "PER-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "PER-03",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "REG-02",
+      "status": "NOT_RUN",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "evidence": "",
+      "defect": ""
+    },
+    {
+      "id": "AUTO-E2E-READONLY",
+      "status": "NOT_RUN",
+      "result": "No ejecutado; el script está implementado pero faltan pytest/playwright Python en el runtime anterior. Pendiente de validar en otra estación.",
+      "evidence": "",
+      "defect": ""
+    }
+  ],
+  "evidence_storage": "qa_brackets/evidence (relative to workspace root)",
+  "last_step_executed": "Se añadió AUTO-E2E-READONLY; se sincronizaron los 86 estados individuales con CSV/JSON/JUnit; se regeneró y compiló el reporte HTML/PDF; se verificaron checkpoint y .gitignore. Se cerró el navegador autenticado; no se guardó storage state.",
+  "next_action_exact": "En nueva estación: cargar .env sin mostrarlo; instalar requirements y Chromium; ejecutar tests/test_e2e_observed_run.py con IDs 658685/543018/1664819 para verificación de solo lectura; luego inspeccionar solo lectura producto Diagnostico Ortodoncia/lista de precios y resolver origen del total cero antes de continuar pagos.",
+  "security_checkpoint": {
+    "password_or_token_written_to_versionable_files": false,
+    "cookies_or_storage_state_saved": false,
+    "env_file_ignored": true,
+    "shared_pos_sessions_modified": false,
+    "external_payment_or_message_sent": false
+  }
 }

@@ -1,13 +1,15 @@
 {
   "summary": {
-    "total": 85,
+    "total": 86,
+    "original": 85,
+    "additional": 1,
     "attempted": 8,
     "passed": 2,
     "failed": 0,
     "blocked": 6,
-    "not_run": 77
+    "not_run": 78
   },
-  "environment": "QA autenticado en mig19_qa_demo mediante .env; pruebas manuales Playwright MCP. Pytest/Playwright Python no disponible localmente por instalación bloqueada por DNS.",
+  "environment": "QA autenticado en mig19_qa_demo mediante .env; casos ejecutados manualmente con Playwright MCP. Pytest/Playwright Python no disponible local por instalación bloqueada por DNS.",
   "tests": [
     {
       "nodeid": "CFG",
@@ -192,7 +194,7 @@
       "outcome": "pass",
       "result": "PASS: se generó Historia clínica .pdf desde la admisión sintética. El PDF descargado contiene el nombre de QA-RUN-20261216-P01 y HC17; no se enviaron documentos externamente.",
       "evidence": [
-        "evidence/screenshots/HIS-001-report-generated-20261216.png",
+        "evidence/screenshots/HIS-001-report-first-page-1.png",
         "evidence/Historia-clinica-QA-RUN-20261216-P01.pdf"
       ]
     },
@@ -550,6 +552,12 @@
       "outcome": "not_run",
       "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
       "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "AUTO-E2E-READONLY",
+      "outcome": "not_run",
+      "result": "No ejecutado; el script está implementado pero faltan pytest/playwright Python en el runtime anterior. Pendiente de validar en otra estación.",
+      "reason": "No ejecutado; el script está implementado pero faltan pytest/playwright Python en el runtime anterior. Pendiente de validar en otra estación."
     }
   ]
 }

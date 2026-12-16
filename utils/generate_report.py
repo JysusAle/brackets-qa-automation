@@ -26,9 +26,56 @@ def tex(value):
 
 
 def module_stats(cases):
+    def campaign_module(case_id):
+        if case_id in {"CFG", "CTR", "CFG-02"}:
+            return "Configuración y clínicas"
+        if case_id.startswith("ESP"):
+            return "Especialidades y tratamientos"
+        if case_id.startswith(("REC", "RES")):
+            return "Recursos y agenda"
+        if case_id.startswith("MED"):
+            return "Personal médico"
+        if case_id.startswith("PAC"):
+            return "Pacientes"
+        if case_id.startswith("ODO"):
+            return "Odontograma"
+        if case_id.startswith("CIT"):
+            return "Citas"
+        if case_id.startswith(("POS", "CAJ", "PAG")):
+            return "POS, caja y pagos"
+        if case_id.startswith("TUR"):
+            return "Turnero"
+        if case_id.startswith(("ADM", "ASG", "FIN", "FIR")):
+            return "Atención médica"
+        if case_id.startswith("EXP"):
+            return "Solicitudes express"
+        if case_id.startswith(("INS", "SAL", "TRA", "RUT", "REA", "INV")):
+            return "Inventario"
+        if case_id.startswith("COM"):
+            return "Compras"
+        if case_id.startswith("APR"):
+            return "Aprobaciones"
+        if case_id.startswith("HIS"):
+            return "Historia clínica"
+        if case_id.startswith(("FAC", "FAG", "DEV")):
+            return "Facturación"
+        if case_id.startswith("MON"):
+            return "Monedero electrónico"
+        if case_id.startswith("ASI"):
+            return "Asistencias"
+        if case_id.startswith("CHAT"):
+            return "Chat-Tonic"
+        if case_id.startswith("PER"):
+            return "Seguridad y roles"
+        if case_id.startswith("REG"):
+            return "Regresión documental"
+        if case_id.startswith("E2E"):
+            return "Flujos E2E"
+        return case_id
+
     stats = defaultdict(lambda: defaultdict(int))
     for row in cases:
-        stats[row["modulo"]][row["estado"]] += 1
+        stats[campaign_module(row["id"])][row["estado"]] += 1
     return sorted(stats.items(), key=lambda item: item[0].lower())
 
 
@@ -102,7 +149,7 @@ figure{{margin:0;padding:.7rem;border:1px solid #d8e0e5;border-radius:6px}} img{
 <p>Otros resultados: registro del paciente sintético persistió tras navegar de módulo; el PDF de Historia clínica se generó y contenía el nombre de prueba y HC17. No se confirmó un defecto de aplicación. El pago/turno en espera/atención/inventario/firmas siguen sin ejecución.</p>
 <h2>Resultados por módulo</h2><table><thead><tr><th>Módulo</th><th>Casos</th><th>PASS</th><th>BLOCKED</th><th>NOT RUN</th></tr></thead><tbody>{''.join(module_rows)}</tbody></table>
 <h2>Evidencia capturada en QA</h2><div class="gallery">{''.join(images)}</div>
-<h2>Detalle de los 85 casos</h2><table><thead><tr><th>ID</th><th>Módulo</th><th>Estado</th><th>Resultado o razón</th><th>Evidencia</th></tr></thead><tbody>{''.join(test_rows)}</tbody></table>
+<h2>Detalle de los {total} casos (85 heredados + 1 adicional)</h2><table><thead><tr><th>ID</th><th>Módulo</th><th>Estado</th><th>Resultado o razón</th><th>Evidencia</th></tr></thead><tbody>{''.join(test_rows)}</tbody></table>
 <p class="small">Defectos confirmados: 0. Las notas históricas de reunión no se presentan como defectos actuales. Integraciones externas, sesiones compartidas y casos aún no ejecutados conservan su estado en results/test_cases.csv y progress.json.</p>
 </body></html>"""
 
@@ -145,7 +192,7 @@ def make_tex(cases, progress, screenshots):
 \usepackage[T1]{fontenc}
 \usepackage[spanish]{babel}
 \usepackage[margin=1.8cm]{geometry}
-\usepackage{graphicx,float,longtable,booktabs,xcolor,hyperref,fancyhdr,enumitem}
+\usepackage{graphicx,float,longtable,booktabs,xcolor,hyperref,fancyhdr,enumitem,url}
 \definecolor{navy}{HTML}{153B5C}
 \pagestyle{fancy}\fancyhf{}\lhead{Brackets Odoo 19 — QA}\rhead{16 dic 2026}\cfoot{\thepage}
 \hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy}
@@ -154,10 +201,10 @@ def make_tex(cases, progress, screenshots):
 {\Huge\bfseries\color{navy} Auditoría funcional QA\par}\vspace{.45cm}
 {\LARGE Brackets Odoo 19\par}\vspace{.6cm}
 {\large Evidencia real del ambiente QA\par}\vfill
-\begin{tabular}{lr}Base de datos:& \texttt{mig19\_qa\_demo}\\Requisitos trazados:& 36\\Casos planificados:& 85\\Casos intentados:& __ATTEMPTED__\\PASS / FAIL:& __PASSED__ / __FAILED__\\BLOCKED / NOT RUN:& __BLOCKED__ / __NOTRUN__\\Fecha de corte:& 16 de diciembre de 2026\end{tabular}
+\begin{tabular}{lr}Base de datos:& \texttt{mig19\_qa\_demo}\\Requisitos trazados:& 36\\Casos planificados:& __TOTAL__ (85 + 1)\\Casos intentados:& __ATTEMPTED__\\PASS / FAIL:& __PASSED__ / __FAILED__\\BLOCKED / NOT RUN:& __BLOCKED__ / __NOTRUN__\\Fecha de corte:& 16 de diciembre de 2026\end{tabular}
 \vfill\end{titlepage}
 \section{Resumen ejecutivo}
-La sesión se autenticó con la credencial local de QA. Se intentaron __ATTEMPTED__ de 85 casos (__COVERAGE__); 2 aprobaron, 0 fallaron y 6 quedaron bloqueados con una razón identificada. 77 permanecen pendientes de ejecución. La tasa PASS respecto de intentados fue __PASSRATE__. Los bloqueados no se consideran PASS ni FAIL.
+La sesión se autenticó con la credencial local de QA. La suite contiene __TOTAL__ casos (85 heredados y una comprobación automatizada de solo lectura). Se intentaron __ATTEMPTED__ (__COVERAGE__); __PASSED__ aprobaron, __FAILED__ fallaron, __BLOCKED__ están bloqueados y __NOTRUN__ no se han ejecutado. La tasa PASS respecto de intentados fue __PASSRATE__. Los bloqueados no se consideran PASS ni FAIL.
 
 La cobertura de trazabilidad es 36/36 requisitos asociados a casos (100\% de cobertura de diseño). La cobertura funcional ejecutada es __COVERAGE__. No se declara que el sistema funcione correctamente: estabilidad insuficiente para calcular, 0 errores de consola observados en el recorrido principal y flujos críticos aún pendientes.
 
@@ -177,7 +224,7 @@ Se creó el paciente sintético \texttt{QA-RUN-20261216-P01 Sintetico} (ID 65868
 El paciente mostró una venta y una reunión. La venta \texttt{S542021} contenía una línea del tratamiento, cantidad 1, total \$0.00 MXN, estado Cotización. La admisión \texttt{1664819} contenía paciente, sucursal y tratamiento correctos; estado Registrado, pago No Pagada, sin médico. El Turnero devolvió “No hay pacientes en espera”. No se intentó pagar el importe cero.
 
 \subsection{Bloqueo de pago y causa probable}
-En esta instancia, la cotización de cero pesos bloqueó el recorrido posterior. El origen no se confirmó. Causa probable: configuración del producto o lista de precios; se requiere cotejo en el desplegado. El repositorio muestra en \texttt{easi\_sale/models/sale\_request\_mixin.py:141--147} precio desde lista o precio de producto; \texttt{easi\_sale/models/medical.py:245--254} mueve a En Espera si todas las líneas están pagadas; el turnero filtra solo ese estado (\texttt{medical\_admission\_turner.py:35--45}). Esto explica el resultado de cola vacía sin confirmar si el tratamiento debía costar cero.
+En esta instancia, la cotización de cero pesos bloqueó el recorrido posterior. El origen no se confirmó. Causa probable: configuración del producto o lista de precios; se requiere cotejo en el desplegado. En el repositorio, \path{sale_request_mixin.py:141--147} obtiene el precio desde la lista o el precio del producto. \path{medical.py:245--254} mueve a En Espera cuando todas las líneas están pagadas; \path{medical_admission_turner.py:35--45} filtra solo ese estado. Esto explica la cola vacía sin confirmar si el tratamiento debía costar cero.
 
 \section{Otros resultados y riesgos}
 El registro del paciente persistió al navegar a otra aplicación. Se generó la Historia clínica PDF y se verificó el nombre sintético y HC17. Las sesiones POS visibles eran preexistentes/compartidas; no se abrieron ni cerraron. El número de defectos actuales confirmados es cero; no equivale a aprobación.
@@ -193,12 +240,12 @@ El registro del paciente persistió al navegar a otra aplicación. Se generó la
 __IMAGES__
 
 \section{Trazabilidad y estado de casos}
-La matriz asocia los 36 requisitos documentados con uno o más casos. El CSV mantiene los 85 casos con referencia, precondiciones, datos sintéticos, pasos, esperado, obtenido, estado y evidencia. 2 PASS, 0 FAIL, 6 BLOCKED y 77 NOT RUN. No se incluyen imágenes con información de pacientes preexistentes.
+La matriz asocia los 36 requisitos documentados con uno o más casos. El CSV mantiene los __TOTAL__ casos con referencia, precondiciones, datos sintéticos, pasos, esperado, obtenido, estado y evidencia. No se incluyen imágenes con información de pacientes preexistentes.
 
 \section{Reproducción}
-Seguir \texttt{README.md}; cargar `.env` localmente y usar los IDs sintéticos actuales si se ejecuta \texttt{test\_e2e\_observed\_run.py}. Instalar requirements y Chromium. Los resultados actuales son manuales y los scripts de Pytest no se han ejecutado por la limitación de dependencias.
+Seguir \texttt{README.md}; cargar `.env` localmente y usar los IDs sintéticos actuales si se ejecuta \path{test_e2e_observed_run.py}. Instalar requirements y Chromium. Los resultados actuales son manuales y los scripts de Pytest no se han ejecutado por la limitación de dependencias.
 \end{document}
-""".replace("__ATTEMPTED__", str(attempted)).replace("__PASSED__", str(passed)).replace("__FAILED__", str(failed)).replace("__BLOCKED__", str(blocked)).replace("__NOTRUN__", str(not_run)).replace("__COVERAGE__", f"{attempted/total*100:.1f}\\%").replace("__PASSRATE__", f"{passed}/{attempted} ({passed/attempted*100:.1f}\\%)").replace("__MODULE_ROWS__", "\n".join(module_table)).replace("__IMAGES__", "\n".join(image_lines))
+""".replace("__TOTAL__", str(total)).replace("__ATTEMPTED__", str(attempted)).replace("__PASSED__", str(passed)).replace("__FAILED__", str(failed)).replace("__BLOCKED__", str(blocked)).replace("__NOTRUN__", str(not_run)).replace("__COVERAGE__", f"{attempted/total*100:.1f}\\%").replace("__PASSRATE__", f"{passed}/{attempted} ({passed/attempted*100:.1f}\\%)").replace("__MODULE_ROWS__", "\n".join(module_table)).replace("__IMAGES__", "\n".join(image_lines))
 
 
 def main():
@@ -210,7 +257,7 @@ def main():
         ("E2E-01-sale-order-zero-20261216.png", "Orden de venta asociada, importe cero; no se pagó"),
         ("ADM-001-registered-unpaid-20261216.png", "Admisión sintética en Registrado y No Pagada"),
         ("TUR-001-no-waiting-admissions-20261216.png", "Turnero sin admisiones en espera"),
-        ("HIS-001-report-generated-20261216.png", "Generación del informe de historia clínica"),
+        ("HIS-001-report-first-page-1.png", "PDF de historia clínica generado para el paciente sintético"),
     ]
     (ROOT / "reports" / "results.html").write_text(
         make_html(cases, progress, screenshots), encoding="utf-8"
