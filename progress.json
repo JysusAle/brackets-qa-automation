@@ -1,0 +1,60 @@
+{
+  "campaign": "Brackets Odoo 19 QA",
+  "updated_at": "2026-12-16T05:45:10+00:00",
+  "phase": "ejecución funcional en curso; E2E parcial bloqueado por importe cero y dependencia de pago",
+  "environment": {
+    "url": "https://qamxbrackets.asimov.com.mx/web/login?redirect=%2Fodoo%3Fdb%3Dmig19_qa_demo",
+    "database": "mig19_qa_demo",
+    "authenticated": true,
+    "credential_source": ".env",
+    "credential_value_recorded": false
+  },
+  "source_documents": {
+    "Documentacion.pdf": "read all 93 pages text and visual review",
+    "Flujo de reunion de seguimiento.pdf": "read all 47 pages text and visual review"
+  },
+  "planned_cases": 85,
+  "executed": 2,
+  "passed": 2,
+  "failed": 0,
+  "blocked": 6,
+  "defects_observed": 0,
+  "completed_cases": [
+    "PAC",
+    "CIT (partial; payment gate blocked)",
+    "ADM (partial; unpaid/doctor gate blocked)",
+    "TUR (blocked by no waiting admission)",
+    "HIS"
+  ],
+  "confirmed_relationships": {
+    "patient": "QA-RUN-20261216-P01 Sintetico (ID 658685, HC17)",
+    "appointment": "17/12/2026 10:00-10:15, Chilpancingo, Diagnóstico Ortodoncia, state Registrado after confirmation",
+    "sale_order": "S542021 (one linked sale; one line qty 1, amount MXN 0.00, quote)",
+    "admission": "ID 1664819 (one linked admission; state Registrado, unpaid, no doctor assigned)"
+  },
+  "blockers": [
+    "Payment E2E blocked: treatment sale line amount is MXN 0.00 and order remains quote; no payment attempted.",
+    "Turnero has no waiting patients because test admission is registered/unpaid.",
+    "POS cases blocked: only preexisting shared sessions observed; no isolated campaign session.",
+    "Python pytest/Playwright dependencies unavailable and pip install failed due restricted DNS; manual Playwright MCP used."
+  ],
+  "evidence": [
+    "evidence/screenshots/PAC-001-patient-persisted-20261216.png",
+    "evidence/screenshots/CIT-001-confirmed-20261216.png",
+    "evidence/screenshots/CIT-001-patient-relations-20261216.png",
+    "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
+    "evidence/screenshots/E2E-01-admission-list-20261216.png",
+    "evidence/screenshots/ADM-001-registered-unpaid-20261216.png",
+    "evidence/screenshots/HIS-001-report-generated-20261216.png",
+    "evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png",
+    "evidence/Historia-clinica-QA-RUN-20261216-P01.pdf"
+  ],
+  "pytest_attempt": {
+    "attempted": true,
+    "exit_code": 1,
+    "reason": "Module pytest not installed; pip install blocked by restricted DNS. No local pytest cases collected."
+  },
+  "notes": "8 de 85 casos explorados manualmente. PASS=2; BLOCKED=6 con evidencia/razón; NOT_RUN=77 pendientes de ejecución. No se realizaron pagos ni cambios en sesiones compartidas.",
+  "attempted": 8,
+  "not_run": 77
+}

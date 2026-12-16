@@ -1,0 +1,555 @@
+{
+  "summary": {
+    "total": 85,
+    "attempted": 8,
+    "passed": 2,
+    "failed": 0,
+    "blocked": 6,
+    "not_run": 77
+  },
+  "environment": "QA autenticado en mig19_qa_demo mediante .env; pruebas manuales Playwright MCP. Pytest/Playwright Python no disponible localmente por instalación bloqueada por DNS.",
+  "tests": [
+    {
+      "nodeid": "CFG",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CTR",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ESP",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "REC",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "MED",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "PAC",
+      "outcome": "pass",
+      "result": "PASS: Paciente QA-RUN-20261216-P01 Sintetico (ID 658685, HC17) creado y reconsultado después de navegar/recargar; registro persistente con flag Es paciente. Solo datos de prueba.",
+      "evidence": [
+        "evidence/screenshots/PAC-001-patient-persisted-20261216.png"
+      ]
+    },
+    {
+      "nodeid": "ODO",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CIT",
+      "outcome": "blocked",
+      "result": "Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago.",
+      "evidence": [
+        "evidence/screenshots/CIT-001-confirmed-20261216.png",
+        "evidence/screenshots/CIT-001-patient-relations-20261216.png",
+        "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
+        "evidence/screenshots/E2E-01-admission-list-20261216.png"
+      ],
+      "reason": "Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago."
+    },
+    {
+      "nodeid": "CIT-LIM",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "AUS",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "POS",
+      "outcome": "blocked",
+      "result": "BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida.",
+      "evidence": [
+        "Observación del tablero POS en sesión QA, 2026-12-16",
+        "captura omitida para no exponer saldos de sesiones preexistentes."
+      ],
+      "reason": "BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida."
+    },
+    {
+      "nodeid": "CAJ",
+      "outcome": "blocked",
+      "result": "BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes.",
+      "evidence": [
+        "Observación del tablero POS en sesión QA, 2026-12-16",
+        "captura omitida para no exponer saldos de sesiones preexistentes."
+      ],
+      "reason": "BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes."
+    },
+    {
+      "nodeid": "PAG",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "TUR",
+      "outcome": "blocked",
+      "result": "BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena.",
+      "evidence": [
+        "evidence/screenshots/TUR-001-no-waiting-admissions-20261216.png"
+      ],
+      "reason": "BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena."
+    },
+    {
+      "nodeid": "ADM",
+      "outcome": "blocked",
+      "result": "Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico.",
+      "evidence": [
+        "evidence/screenshots/ADM-001-registered-unpaid-20261216.png"
+      ],
+      "reason": "Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico."
+    },
+    {
+      "nodeid": "ASG",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "EXP",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "INS",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "SAL",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "TRA",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "RUT",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "REA",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "COM",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FIR",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "APR",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FIN",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "HIS",
+      "outcome": "pass",
+      "result": "PASS: se generó Historia clínica .pdf desde la admisión sintética. El PDF descargado contiene el nombre de QA-RUN-20261216-P01 y HC17; no se enviaron documentos externamente.",
+      "evidence": [
+        "evidence/screenshots/HIS-001-report-generated-20261216.png",
+        "evidence/Historia-clinica-QA-RUN-20261216-P01.pdf"
+      ]
+    },
+    {
+      "nodeid": "FAC",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FAG",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "DEV",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "MON",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ASI",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "REC-FAC",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CHAT",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "PER",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "REG",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "E2E-01",
+      "outcome": "blocked",
+      "result": "Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre.",
+      "evidence": [
+        "evidence/screenshots/CIT-001-confirmed-20261216.png",
+        "evidence/screenshots/CIT-001-patient-relations-20261216.png",
+        "evidence/screenshots/E2E-01-sale-order-zero-20261216.png",
+        "evidence/screenshots/E2E-01-admission-list-20261216.png",
+        "evidence/screenshots/ADM-001-registered-unpaid-20261216.png"
+      ],
+      "reason": "Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre."
+    },
+    {
+      "nodeid": "E2E-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "E2E-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "E2E-04",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "E2E-05",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "E2E-06",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CFG-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ESP-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "RES-01",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "MED-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "PAC-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ODO-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CIT-04",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CIT-05",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CIT-06",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CIT-07",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CIT-08",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CIT-09",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "POS-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "POS-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CAJ-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "TUR-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ADM-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ASG-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "EXP-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "EXP-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "INV-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "INV-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "INV-04",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "INV-05",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "INV-06",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "COM-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "APR-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "APR-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FIR-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FIR-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "HIS-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FAC-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FAC-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "FAG-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "DEV-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "MON-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "MON-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ASI-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "ASI-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "CHAT-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "PER-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "PER-03",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    },
+    {
+      "nodeid": "REG-02",
+      "outcome": "not_run",
+      "result": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso.",
+      "reason": "No ejecutado durante esta iteración; pendiente de ejecución en la campaña en curso."
+    }
+  ]
+}

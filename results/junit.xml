@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="Brackets Odoo QA" tests="85" failures="0" errors="0" skipped="83">
+  <testcase classname="Configuración" name="CFG">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_center / easi_areas_attention" name="CTR">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_personnel / easi_medical_treatment" name="ESP">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="appointment_community / easi_medical_center" name="REC">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_personnel" name="MED">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_patient" name="PAC" status="passed" />
+  <testcase classname="easi_clinic_history / kgc_odontogram_api" name="ODO">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_attention_appointment / appointment_community" name="CIT">
+    <skipped message="BLOCKED: Parcial; BLOQUEADO para el criterio completo. Reserva confirmada y persistida en matriz: 17/12/2026 10:00-10:15, sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia. Se observó 1 venta vinculada (S542021) con 1 línea, qty 1, importe $0.00, estado Cotización; se observó 1 admisión vinculada (ID 1664819), estado Registrado y Pago No Pagada. No se observó duplicidad. No se pudo comprobar En Espera ni pasar a atención porque no hay importe pagable; no se alteró precio ni se registró pago." />
+  </testcase>
+  <testcase classname="easi_attention_appointment" name="CIT-LIM">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_attention_appointment" name="AUS">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_sale" name="POS">
+    <skipped message="BLOCKED: BLOCKED: tablero mostró sesiones preexistentes en varias sucursales, incluidas abiertas y con ventas. No se encontró una sesión aislada de campaña; no se abrió caja, vendió, pagó ni cerró sesión compartida." />
+  </testcase>
+  <testcase classname="easi_sale" name="CAJ">
+    <skipped message="BLOCKED: BLOCKED: no había caja inequívocamente aislada para campaña; se preservaron todas las sesiones preexistentes." />
+  </testcase>
+  <testcase classname="easi_sale" name="PAG">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_sale_attention_appointment" name="TUR">
+    <skipped message="BLOCKED: BLOCKED: el Turnero respondió “No hay pacientes en espera de atención” mientras la única admisión de campaña permanecía Registrado/No Pagada. No se creó ni modificó una admisión ajena." />
+  </testcase>
+  <testcase classname="easi_medical_attention / easi_clinic_history_attention" name="ADM">
+    <skipped message="BLOCKED: Parcial/BLOCKED: una admisión para el paciente QA se creó y relaciona a sucursal 2. MXB Chilpancingo, tratamiento Diagnóstico Ortodoncia; estado Registrado, Pago No Pagada, sin médico asignado. La transición está deshabilitada. Caso integral pendiente de orden pagada y actor médico." />
+  </testcase>
+  <testcase classname="easi_sale_attention_requests" name="ASG">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_attention_requests / easi_sale_attention_requests" name="EXP">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_stock_location_route / easi_sale_attention_requests" name="INS">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_stock_location_route" name="SAL">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_stock_location_route" name="TRA">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_stock_location_route" name="RUT">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_stock_location_route" name="REA">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="purchase / easi_medical_stock_location_route" name="COM">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_attention / easi_medical_approvals" name="FIR">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="approvals_community / easi_medical_approvals" name="APR">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_attention" name="FIN">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_clinic_history / easi_medical_attention_documents" name="HIS" status="passed" />
+  <testcase classname="easi_sale / account" name="FAC">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_sale / account" name="FAG">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_sale / account" name="DEV">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_sale" name="MON">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="hr_attendance" name="ASI">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="hr_attendance / integración por identificar" name="REC-FAC">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="chattonic / chattonic_appointment" name="CHAT">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="easi_medical_center / security" name="PER">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Por identificar en PDF" name="REG">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Integración" name="E2E-01">
+    <skipped message="BLOCKED: Parcial/BLOCKED en Pago→En Espera→Médico/Atención: paciente-cita-venta-admisión relacionados; la línea del tratamiento vale $0.00 y la orden sigue como Cotización, por lo que no se ejecutó pago. Continúa pendiente probar inventario, firmas y cierre." />
+  </testcase>
+  <testcase classname="Integración" name="E2E-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Integración" name="E2E-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Integración" name="E2E-04">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Integración" name="E2E-05">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Seguridad" name="E2E-06">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Módulos de asistencia" name="CFG-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Catálogos médicos" name="ESP-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Recursos/citas" name="RES-01">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Personal médico" name="MED-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Pacientes/contactos" name="PAC-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Odontograma" name="ODO-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Citas" name="CIT-04">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Citas" name="CIT-05">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Citas" name="CIT-06">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Citas" name="CIT-07">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Citas" name="CIT-08">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Calendario" name="CIT-09">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="POS/ventas" name="POS-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="POS" name="POS-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="POS/caja" name="CAJ-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Turnero" name="TUR-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Atención médica" name="ADM-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Atención médica" name="ASG-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Solicitudes/ventas" name="EXP-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Solicitudes/POS" name="EXP-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Inventario/atención" name="INV-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Inventario/atención" name="INV-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Inventario" name="INV-04">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Inventario/compras" name="INV-05">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Inventario/permisos" name="INV-06">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Compras/contactos" name="COM-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Aprobaciones" name="APR-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Aprobaciones" name="APR-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Atención médica" name="FIR-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Atención médica" name="FIR-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Historia clínica" name="HIS-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Facturación" name="FAC-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Facturación" name="FAC-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="POS/facturación" name="FAG-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="POS/facturación" name="DEV-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Wallet/POS" name="MON-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Wallet/POS" name="MON-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Asistencias" name="ASI-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Asistencias" name="ASI-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Integración" name="CHAT-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Seguridad" name="PER-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Seguridad" name="PER-03">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+  <testcase classname="Regresión" name="REG-02">
+    <skipped message="NOT_RUN: pendiente de ejecución" />
+  </testcase>
+</testsuite>
